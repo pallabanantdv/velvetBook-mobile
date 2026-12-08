@@ -1,0 +1,99 @@
+- generic [active] [ref=f11e1]:
+  - generic [ref=f11e7]:
+    - img "VelvetBook" [ref=f11e10]
+    - heading "VELVETBOOK" [level=1] [ref=f11e13]
+    - generic [ref=f11e14]:
+      - generic [ref=f11e15]: Beauty
+      - generic [ref=f11e16]: •
+      - generic [ref=f11e17]: Wellness
+      - generic [ref=f11e18]: •
+      - generic [ref=f11e19]: Yours
+  - banner [ref=f11e23]:
+    - generic [ref=f11e24]:
+      - generic [ref=f11e25]:
+        - img "Velvetbook" [ref=f11e26]
+        - generic [ref=f11e27]:
+          - heading "VELVETBOOK" [level=1] [ref=f11e28]
+          - generic [ref=f11e36]:
+            - generic [ref=f11e37]: Beauty
+            - generic [ref=f11e38]: •
+            - generic [ref=f11e39]: Wellness
+            - generic [ref=f11e40]: •
+            - generic [ref=f11e41]: Yours
+      - generic [ref=f11e42]:
+        - button "Notifications" [ref=f11e44] [cursor=pointer]:
+          - generic [ref=f11e48]: "2"
+        - button [ref=f11e50]:
+          - img "Profile" [ref=f11e52]
+  - main [ref=f11e55]:
+    - generic [ref=f11e56]:
+      - generic [ref=f11e57]:
+        - button "Single Deals Best services at unbeatable prices" [ref=f11e58]:
+          - generic [ref=f11e63]:
+            - generic [ref=f11e64]: Single Deals
+            - generic [ref=f11e65]: Best services at unbeatable prices
+        - generic: OR
+        - button "Packages Curated combos for complete care" [ref=f11e66]:
+          - generic [ref=f11e72]:
+            - generic [ref=f11e73]: Packages
+            - generic [ref=f11e74]: Curated combos for complete care
+      - generic [ref=f11e75]:
+        - textbox "Search services, salons, or spas..." [ref=f11e80]
+        - button "Filters" [ref=f11e81]
+      - generic [ref=f11e84]:
+        - button "All" [ref=f11e85]
+        - button "Hair" [ref=f11e93]
+        - button "Massage" [ref=f11e102]
+        - button "Facial" [ref=f11e110]
+        - button "Nails" [ref=f11e116]
+        - button "Spa" [ref=f11e125]
+        - button "Barber" [ref=f11e133]
+        - button "Makeup" [ref=f11e140]
+        - button "More" [ref=f11e149]
+      - generic [ref=f11e164]:
+        - generic [ref=f11e170]:
+          - paragraph [ref=f11e171]: Exclusive Deals Every Week!
+          - paragraph [ref=f11e172]: New offers on your favorite services. Don't miss out!
+        - button "Notify Me" [ref=f11e173]
+    - button [aria-hidden]
+    - dialog [aria-hidden]:
+      - generic:
+        - heading [level=2]: Filters
+        - button
+      - generic:
+        - generic:
+          - button:
+            - generic:
+              - generic: Suburbs
+              - generic: All Suburbs
+        - generic:
+          - button:
+            - generic:
+              - generic: Languages
+              - generic: All Languages
+        - generic:
+          - button:
+            - generic:
+              - generic: Price
+              - generic: Any Price
+        - generic:
+          - button:
+            - generic:
+              - generic: Nationalities
+              - generic: All Nationalities
+        - generic:
+          - button:
+            - generic:
+              - generic: Sort by
+              - generic: Most Popular
+      - generic:
+        - button: Reset Filters
+        - button: Apply
+  - navigation [ref=f11e177]:
+    - list [ref=f11e178]:
+      - listitem [ref=f11e179]:
+        - link "Home" [ref=f11e180] [cursor=pointer]:
+          - /url: /home
+      - listitem [ref=f11e185]:
+        - link "Deals" [ref=f11e186] [cursor=pointer]:
+          - /url: /deals

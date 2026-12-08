@@ -1,0 +1,96 @@
+- generic [active] [ref=f16e1]:
+  - banner [ref=f16e51]:
+    - generic [ref=f16e52]:
+      - generic [ref=f16e53]:
+        - img "Velvetbook" [ref=f16e54]
+        - generic [ref=f16e55]:
+          - heading "VELVETBOOK" [level=1] [ref=f16e56]
+          - generic [ref=f16e64]:
+            - generic [ref=f16e65]: Beauty
+            - generic [ref=f16e66]: •
+            - generic [ref=f16e67]: Wellness
+            - generic [ref=f16e68]: •
+            - generic [ref=f16e69]: Yours
+      - generic [ref=f16e70]:
+        - button "Notifications" [ref=f16e72] [cursor=pointer]:
+          - generic [ref=f16e76]: "2"
+        - button [ref=f16e78]:
+          - img "Profile" [ref=f16e80]
+  - main [ref=f16e83]:
+    - generic [ref=f16e85]:
+      - generic [ref=f16e86]:
+        - button "Go back" [ref=f16e87]
+        - button "Share profile" [ref=f16e90]
+      - generic [ref=f16e98]:
+        - generic [ref=f16e99]:
+          - generic [ref=f16e100]:
+            - img "Georgina Kate" [ref=f16e102]
+            - button "Play expert video" [ref=f16e103]
+          - paragraph [ref=f16e107]: With over 10 years of professional experience, Georgina specializes in precision haircuts, advanced styling, and personalized hair care. She is passionate about creating looks that enhance natural beauty while maintaining hair health. Known for her attention to detail and warm personality, Georgina ensures every client leaves feeling confident and refreshed.
+        - heading "Georgina Kate" [level=1] [ref=f16e109]
+        - generic [ref=f16e114]: Certified Hairdresser
+        - generic [ref=f16e118]:
+          - generic [ref=f16e119]: "4.8"
+          - generic [ref=f16e124]: 119 Reviews
+          - generic [ref=f16e126]: 10 Years Experience
+      - generic [ref=f16e131]:
+        - link "Book Now" [ref=f16e132] [cursor=pointer]:
+          - /url: /booking
+        - link "Message Now" [ref=f16e135] [cursor=pointer]:
+          - /url: /specificexpertmessage/e1
+      - article [ref=f16e138]:
+        - heading "Tags" [level=2] [ref=f16e145]
+        - generic [ref=f16e146]:
+          - generic [ref=f16e147]: Hair Cut
+          - generic [ref=f16e148]: Free Styling
+          - generic [ref=f16e149]: Blow Dry
+          - generic [ref=f16e150]: Hair Spa
+          - generic [ref=f16e151]: Coloring
+          - generic [ref=f16e152]: Keratin
+      - article [ref=f16e153]:
+        - generic [ref=f16e154]:
+          - heading "Reviews (119)" [level=2] [ref=f16e155]
+          - button "View All Reviews" [ref=f16e156]
+        - generic [ref=f16e160]:
+          - article [ref=f16e161]:
+            - generic [ref=f16e162]:
+              - img "Sarah M." [ref=f16e164]
+              - generic [ref=f16e165]:
+                - paragraph [ref=f16e166]: Sarah M.
+                - paragraph [ref=f16e167]: "5.0"
+            - paragraph [ref=f16e179]: Absolutely amazing experience! Georgina really understood exactly what I wanted.
+          - article [ref=f16e180]:
+            - generic [ref=f16e181]:
+              - img "Emily R." [ref=f16e183]
+              - generic [ref=f16e184]:
+                - paragraph [ref=f16e185]: Emily R.
+                - paragraph [ref=f16e186]: "4.8"
+            - paragraph [ref=f16e198]: Professional, friendly, and incredibly talented. My hair has never looked better!
+      - article [ref=f16e199]:
+        - generic [ref=f16e200]:
+          - heading "Certification" [level=2] [ref=f16e206]
+          - generic [ref=f16e207]: Verified
+        - generic [ref=f16e216]:
+          - paragraph [ref=f16e217]: Certified in Hair Cutting & Styling
+          - list [ref=f16e218]:
+            - listitem [ref=f16e219]:
+              - generic [ref=f16e222]: Advanced Hair Design Diploma
+            - listitem [ref=f16e223]:
+              - generic [ref=f16e226]: Professional Salon Training Certified
+      - article [ref=f16e227]:
+        - heading "Hobbies" [level=2] [ref=f16e233]
+        - generic [ref=f16e234]:
+          - generic [ref=f16e235]: Creative Styling
+          - generic [ref=f16e243]: Fashion Photography
+          - generic [ref=f16e248]: Traveling
+          - generic [ref=f16e252]: Hair Trends Research
+          - generic [ref=f16e257]: Creating Hair Tutorials
+  - navigation [ref=f16e262]:
+    - list [ref=f16e263]:
+      - listitem [ref=f16e264]:
+        - link "Home" [ref=f16e265] [cursor=pointer]:
+          - /url: /home
+      - listitem [ref=f16e270]:
+        - link "Deals" [ref=f16e271] [cursor=pointer]:
+          - /url: /deals
+  - alert [ref=f16e276]

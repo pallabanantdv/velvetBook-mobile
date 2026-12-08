@@ -1,0 +1,234 @@
+- generic [active] [ref=f18e1]:
+  - banner [ref=f18e51]:
+    - generic [ref=f18e52]:
+      - generic [ref=f18e53]:
+        - img "Velvetbook" [ref=f18e54]
+        - generic [ref=f18e55]:
+          - heading "VELVETBOOK" [level=1] [ref=f18e56]
+          - generic [ref=f18e64]:
+            - generic [ref=f18e65]: Beauty
+            - generic [ref=f18e66]: •
+            - generic [ref=f18e67]: Wellness
+            - generic [ref=f18e68]: •
+            - generic [ref=f18e69]: Yours
+      - generic [ref=f18e70]:
+        - button "Notifications" [ref=f18e72] [cursor=pointer]:
+          - generic [ref=f18e76]: "2"
+        - button [ref=f18e78]:
+          - img "Profile" [ref=f18e80]
+  - main [ref=f18e83]:
+    - generic [ref=f18e84]:
+      - generic [ref=f18e85]:
+        - textbox "Search services, salons, spas..." [ref=f18e90]
+        - button "Enable location" [ref=f18e92]
+        - button "Open filters" [ref=f18e98]
+      - generic [ref=f18e100]:
+        - generic [ref=f18e101]:
+          - img "Glamour Salon" [ref=f18e102]
+          - button "Previous image" [ref=f18e103]
+          - button "Next image" [ref=f18e106]
+          - generic [ref=f18e109]:
+            - button "Timings" [ref=f18e111]
+            - button "Share" [ref=f18e115]
+        - generic [ref=f18e122]:
+          - img "Glamour Salon" [ref=f18e124]
+          - generic [ref=f18e125]:
+            - paragraph [ref=f18e126]: Glamour Salon
+            - generic [ref=f18e127]: Online
+          - button "Share salon" [ref=f18e132]
+        - generic [ref=f18e135]:
+          - button "Call Now" [ref=f18e136]
+          - button "Watch Video" [ref=f18e139]
+          - button "Book Now" [ref=f18e143]
+      - generic [ref=f18e147]:
+        - generic [ref=f18e148]:
+          - generic [ref=f18e149]:
+            - button "Massage Therapy" [ref=f18e151]
+            - button "Nail Care" [ref=f18e159]
+            - button "Facials & Skincare" [ref=f18e167]
+            - button "Hair Services" [ref=f18e175]
+            - button "Makeup & Brows" [ref=f18e184]
+            - button "Waxing & Body Care" [ref=f18e193]
+            - button "Pamper Packages" [ref=f18e199]
+            - button "Wellness" [ref=f18e206]
+          - button "Next category" [ref=f18e211]
+        - generic [ref=f18e214]:
+          - generic [ref=f18e215]:
+            - heading "Select Services" [level=2] [ref=f18e216]
+            - paragraph [ref=f18e217]: Nail Care • 9 available
+          - button "View All" [ref=f18e218]
+        - generic [ref=f18e222]:
+          - article [ref=f18e466]:
+            - button "View images for Classic Manicure" [ref=f18e467]:
+              - img "Classic Manicure" [ref=f18e468]
+            - generic [ref=f18e469]:
+              - heading [level=3] [ref=f18e470]:
+                - button "Classic Manicure" [ref=f18e471]
+              - generic [ref=f18e472]:
+                - generic [ref=f18e473]:
+                  - paragraph [ref=f18e474]: $45
+                  - generic [ref=f18e475]: 45 min
+                - button "Select Classic Manicure" [ref=f18e480]
+          - article [ref=f18e482]:
+            - button "View images for Gel Polish" [ref=f18e483]:
+              - img "Gel Polish" [ref=f18e484]
+            - generic [ref=f18e485]:
+              - heading [level=3] [ref=f18e486]:
+                - button "Gel Polish" [ref=f18e487]
+              - generic [ref=f18e488]:
+                - generic [ref=f18e489]:
+                  - paragraph [ref=f18e490]: $55
+                  - generic [ref=f18e491]: 60 min
+                - button "Select Gel Polish" [ref=f18e496]
+          - article [ref=f18e498]:
+            - button "View images for Spa Pedicure" [ref=f18e499]:
+              - img "Spa Pedicure" [ref=f18e500]
+            - generic [ref=f18e501]:
+              - heading [level=3] [ref=f18e502]:
+                - button "Spa Pedicure" [ref=f18e503]
+              - generic [ref=f18e504]:
+                - generic [ref=f18e505]:
+                  - paragraph [ref=f18e506]: $65
+                  - generic [ref=f18e507]: 60 min
+                - button "Select Spa Pedicure" [ref=f18e512]
+          - article [ref=f18e514]:
+            - button "View images for Acrylic Full Set" [ref=f18e515]:
+              - img "Acrylic Full Set" [ref=f18e516]
+            - generic [ref=f18e517]:
+              - heading [level=3] [ref=f18e518]:
+                - button "Acrylic Full Set" [ref=f18e519]
+              - generic [ref=f18e520]:
+                - generic [ref=f18e521]:
+                  - paragraph [ref=f18e522]: $75
+                  - generic [ref=f18e523]: 75 min
+                - button "Select Acrylic Full Set" [ref=f18e528]
+          - article [ref=f18e530]:
+            - button "View images for French Manicure" [ref=f18e531]:
+              - img "French Manicure" [ref=f18e532]
+            - generic [ref=f18e533]:
+              - heading [level=3] [ref=f18e534]:
+                - button "French Manicure" [ref=f18e535]
+              - generic [ref=f18e536]:
+                - generic [ref=f18e537]:
+                  - paragraph [ref=f18e538]: $50
+                  - generic [ref=f18e539]: 45 min
+                - button "Select French Manicure" [ref=f18e544]
+          - article [ref=f18e546]:
+            - button "View images for Nail Art Design" [ref=f18e547]:
+              - img "Nail Art Design" [ref=f18e548]
+            - generic [ref=f18e549]:
+              - heading [level=3] [ref=f18e550]:
+                - button "Nail Art Design" [ref=f18e551]
+              - generic [ref=f18e552]:
+                - generic [ref=f18e553]:
+                  - paragraph [ref=f18e554]: $70
+                  - generic [ref=f18e555]: 60 min
+                - button "Select Nail Art Design" [ref=f18e560]
+          - article [ref=f18e562]:
+            - button "View images for Paraffin Treatment" [ref=f18e563]:
+              - img "Paraffin Treatment" [ref=f18e564]
+            - generic [ref=f18e565]:
+              - heading [level=3] [ref=f18e566]:
+                - button "Paraffin Treatment" [ref=f18e567]
+              - generic [ref=f18e568]:
+                - generic [ref=f18e569]:
+                  - paragraph [ref=f18e570]: $40
+                  - generic [ref=f18e571]: 30 min
+                - button "Select Paraffin Treatment" [ref=f18e576]
+          - article [ref=f18e578]:
+            - button "View images for Dip Powder Nails" [ref=f18e579]:
+              - img "Dip Powder Nails" [ref=f18e580]
+            - generic [ref=f18e581]:
+              - heading [level=3] [ref=f18e582]:
+                - button "Dip Powder Nails" [ref=f18e583]
+              - generic [ref=f18e584]:
+                - generic [ref=f18e585]:
+                  - paragraph [ref=f18e586]: $60
+                  - generic [ref=f18e587]: 60 min
+                - button "Select Dip Powder Nails" [ref=f18e592]
+        - generic [ref=f18e351]:
+          - button "Back" [disabled] [ref=f18e352]
+          - generic [ref=f18e356]:
+            - button "1" [ref=f18e357]
+            - button "2" [ref=f18e358]
+          - button "Next" [ref=f18e359]
+        - button "Select services to continue" [disabled] [ref=f18e364]
+      - generic [ref=f18e370]:
+        - generic [ref=f18e371]:
+          - heading "Staff" [level=2] [ref=f18e372]
+          - button "View All" [ref=f18e373]
+        - generic [ref=f18e377]:
+          - article [ref=f18e378]:
+            - generic [ref=f18e379]:
+              - link "Sony":
+                - /url: /specificexpert/e1
+                - img "Sony" [ref=f18e380] [cursor=pointer]
+            - generic [ref=f18e381]:
+              - paragraph [ref=f18e382]:
+                - link "Sony" [ref=f18e383] [cursor=pointer]:
+                  - /url: /specificexpert/e1
+              - link [ref=f18e384] [cursor=pointer]:
+                - /url: /specificexpert/e1
+                - paragraph [ref=f18e385]: 5 Years Experience
+              - button "Select" [ref=f18e387]
+          - article [ref=f18e388]:
+            - generic [ref=f18e389]:
+              - link "Jesai":
+                - /url: /specificexpert/e1
+                - img "Jesai" [ref=f18e390] [cursor=pointer]
+            - generic [ref=f18e391]:
+              - paragraph [ref=f18e392]:
+                - link "Jesai" [ref=f18e393] [cursor=pointer]:
+                  - /url: /specificexpert/e1
+              - link [ref=f18e394] [cursor=pointer]:
+                - /url: /specificexpert/e1
+                - paragraph [ref=f18e395]: 5 Years Experience
+              - button "Select" [ref=f18e397]
+          - article [ref=f18e398]:
+            - generic [ref=f18e399]:
+              - link "Sami":
+                - /url: /specificexpert/e1
+                - img "Sami" [ref=f18e400] [cursor=pointer]
+            - generic [ref=f18e401]:
+              - paragraph [ref=f18e402]:
+                - link "Sami" [ref=f18e403] [cursor=pointer]:
+                  - /url: /specificexpert/e1
+              - link [ref=f18e404] [cursor=pointer]:
+                - /url: /specificexpert/e1
+                - paragraph [ref=f18e405]: 5 Years Experience
+              - button "Select" [ref=f18e407]
+          - article [ref=f18e408]:
+            - generic [ref=f18e409]:
+              - link "Samar":
+                - /url: /specificexpert/e1
+                - img "Samar" [ref=f18e410] [cursor=pointer]
+            - generic [ref=f18e411]:
+              - paragraph [ref=f18e412]:
+                - link "Samar" [ref=f18e413] [cursor=pointer]:
+                  - /url: /specificexpert/e1
+              - link [ref=f18e414] [cursor=pointer]:
+                - /url: /specificexpert/e1
+                - paragraph [ref=f18e415]: 5 Years Experience
+              - button "Select" [ref=f18e417]
+      - generic [ref=f18e418]:
+        - generic [ref=f18e419]:
+          - heading "Reviews" [level=2] [ref=f18e420]
+          - button "View All" [ref=f18e421]
+        - article [ref=f18e425]:
+          - generic [ref=f18e426]:
+            - img "Daniel K." [ref=f18e428]
+            - generic [ref=f18e429]:
+              - generic [ref=f18e430]:
+                - paragraph [ref=f18e431]: Daniel K.
+                - button "More options" [ref=f18e432]
+              - generic [ref=f18e437]: 2 days ago
+          - paragraph [ref=f18e450]: Amazing experience. The ambiance was so relaxing and the sessions were pure bliss.
+  - navigation [ref=f18e451]:
+    - list [ref=f18e452]:
+      - listitem [ref=f18e453]:
+        - link "Home" [ref=f18e454] [cursor=pointer]:
+          - /url: /home
+      - listitem [ref=f18e459]:
+        - link "Deals" [ref=f18e460] [cursor=pointer]:
+          - /url: /deals
+  - alert [ref=f18e465]

@@ -1,0 +1,28 @@
+- generic [ref=f1e3]:
+  - generic [ref=f1e4]:
+    - heading "Let's confirm you are human" [level=1] [ref=f1e6]
+    - generic [ref=f1e7]:
+      - paragraph [ref=f1e9]: Complete the security check before continuing. This step verifies that you are not a bot, which helps to protect your account and prevent spam.
+      - button "Begin" [ref=f1e12] [cursor=pointer]
+  - generic [ref=f1e13]:
+    - generic [ref=f1e14]: Select language
+    - combobox "Select language" [ref=f1e15]:
+      - option "العربية"
+      - option "Čeština"
+      - option "Dansk"
+      - option "Deutsch"
+      - option "English" [selected]
+      - option "Español"
+      - option "Français"
+      - option "Bahasa Indonesia"
+      - option "Italiano"
+      - option "日本語"
+      - option "한국어"
+      - option "Nederlands"
+      - option "Polski"
+      - option "Português"
+      - option "Svenska"
+      - option "ไทย"
+      - option "Türkçe"
+      - option "中文"
+    - button "Apply" [ref=f1e16] [cursor=pointer]

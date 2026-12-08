@@ -1,0 +1,183 @@
+- generic [active] [ref=f4e1]:
+  - generic [ref=f4e35]:
+    - img "VelvetBook" [ref=f4e38]
+    - heading "VELVETBOOK" [level=1] [ref=f4e41]
+    - generic [ref=f4e42]:
+      - generic [ref=f4e43]: Beauty
+      - generic [ref=f4e44]: •
+      - generic [ref=f4e45]: Wellness
+      - generic [ref=f4e46]: •
+      - generic [ref=f4e47]: Yours
+  - banner [ref=f4e51]:
+    - generic [ref=f4e52]:
+      - generic [ref=f4e53]:
+        - img "Velvetbook" [ref=f4e54]
+        - generic [ref=f4e55]:
+          - heading "VELVETBOOK" [level=1] [ref=f4e56]
+          - generic [ref=f4e64]:
+            - generic [ref=f4e65]: Beauty
+            - generic [ref=f4e66]: •
+            - generic [ref=f4e67]: Wellness
+            - generic [ref=f4e68]: •
+            - generic [ref=f4e69]: Yours
+      - generic [ref=f4e71]:
+        - textbox "Search services, salons, spas..." [ref=f4e76]
+        - button "Enable location" [ref=f4e78]
+        - button "Open filters" [ref=f4e84]
+      - navigation "Primary navigation" [ref=f4e86]:
+        - link "Home" [ref=f4e87] [cursor=pointer]:
+          - /url: /home
+        - link "Deals" [ref=f4e88] [cursor=pointer]:
+          - /url: /deals
+        - link "Negotiation" [ref=f4e89] [cursor=pointer]:
+          - /url: /service-category/barber
+        - link "My Bookings" [ref=f4e90] [cursor=pointer]:
+          - /url: /mybooking
+      - generic [ref=f4e91]:
+        - button [ref=f4e93] [cursor=pointer]
+        - button "Notifications" [ref=f4e97] [cursor=pointer]:
+          - generic [ref=f4e101]: "2"
+        - button [ref=f4e103]:
+          - img "Profile" [ref=f4e105]
+  - main [ref=f4e108]:
+    - generic [ref=f4e110]:
+      - complementary [ref=f4e111]:
+        - generic [ref=f4e112]:
+          - generic [ref=f4e113]:
+            - paragraph [ref=f4e114]: Velvetbook
+            - heading "My Bookings" [level=2] [ref=f4e115]
+            - paragraph [ref=f4e116]: Manage appointments, receipts and history in one calm place.
+          - navigation [ref=f4e117]:
+            - button "Service" [ref=f4e118]
+            - button "Receipt" [ref=f4e122]
+            - button "History" [ref=f4e127]
+          - generic [ref=f4e133]:
+            - generic [ref=f4e142]:
+              - paragraph [ref=f4e143]: Wellness is a Lifestyle
+              - paragraph [ref=f4e144]: Book calm, feel renewed.
+            - img "Wellness lifestyle" [ref=f4e146]
+            - link "Explore Services" [ref=f4e149] [cursor=pointer]:
+              - /url: /home
+              - text: Explore Services
+              - generic [aria-hidden] [ref=f4e150]: →
+      - generic [ref=f4e151]:
+        - generic [ref=f4e152]:
+          - generic [ref=f4e153]:
+            - heading "My Bookings" [level=1] [ref=f4e154]
+            - paragraph [ref=f4e155]: View and manage your appointments in one place.
+          - link "New Booking" [ref=f4e156] [cursor=pointer]:
+            - /url: /specificorganizationbook/store-1
+        - generic [ref=f4e158]:
+          - button "Service - 1" [ref=f4e159]
+          - button "Service - 2" [ref=f4e160]
+          - button "Service - 3" [ref=f4e161]
+          - button "Service - 4" [ref=f4e162]
+          - button "Service - 5" [ref=f4e163]
+          - button "Cancelled (2)" [ref=f4e164]
+        - generic [ref=f4e165]:
+          - generic [ref=f4e166]:
+            - article [ref=f4e167]:
+              - generic [ref=f4e168]:
+                - img "Swedish Massage" [ref=f4e170]
+                - generic [ref=f4e171]:
+                  - heading "Swedish Massage" [level=3] [ref=f4e172]
+                  - paragraph [ref=f4e173]: 60 min•$88
+              - button "Change" [ref=f4e174]
+            - article [ref=f4e177]:
+              - generic [ref=f4e178]:
+                - img "Sony" [ref=f4e180]
+                - generic [ref=f4e181]:
+                  - heading "Sony" [level=3] [ref=f4e182]
+                  - paragraph [ref=f4e183]: Therapist
+                  - generic [ref=f4e184]:
+                    - generic [ref=f4e187]: "4.9"
+                    - generic [ref=f4e188]: (234)
+                  - paragraph [ref=f4e189]: 5 Years Exp
+              - button "Change" [ref=f4e190]
+            - article [ref=f4e193]:
+              - paragraph [ref=f4e195]: May 2026
+              - generic [ref=f4e196]:
+                - paragraph [ref=f4e197]: May 22
+                - paragraph [ref=f4e198]: Friday
+                - paragraph [ref=f4e199]: 11:00 AM
+              - button "Change" [ref=f4e204]
+              - generic [ref=f4e207]:
+                - paragraph [ref=f4e208]: Booking notes
+                - generic [ref=f4e209]:
+                  - generic [ref=f4e210]: Flexible Booking
+                  - generic [ref=f4e213]: Secure & Private
+                  - generic [ref=f4e217]: Arrive 10 mins early
+                  - generic [ref=f4e221]: Free cancel before 24h
+          - generic [ref=f4e224]:
+            - generic [ref=f4e225]:
+              - generic [ref=f4e226]:
+                - img "Lomi Massage, Melbourne" [ref=f4e227]
+                - button "Timings" [ref=f4e231]
+              - generic [ref=f4e235]:
+                - img "Lomi Massage, Melbourne" [ref=f4e237]
+                - generic [ref=f4e238]:
+                  - heading "Lomi Massage, Melbourne" [level=3] [ref=f4e240]
+                  - generic [ref=f4e244]:
+                    - generic [ref=f4e245]: 12 Ascot Vale Rd, Ascot Vale VIC 3032, Melbourne
+                    - generic [ref=f4e250]:
+                      - generic [ref=f4e253]: "4.8"
+                      - generic [ref=f4e254]: (320+)
+                - generic [ref=f4e255]:
+                  - generic [ref=f4e256]: Flexible Booking
+                  - generic [ref=f4e259]: Secure & Private
+            - generic [ref=f4e263]:
+              - generic [ref=f4e264]:
+                - generic [ref=f4e265]:
+                  - paragraph [ref=f4e266]: Selected Services
+                  - paragraph [ref=f4e267]: Total Services - 1
+                - generic [ref=f4e268]: Service - 1
+              - generic [ref=f4e270]:
+                - generic [ref=f4e271]:
+                  - img "Swedish Massage" [ref=f4e273]
+                  - generic [ref=f4e274]:
+                    - paragraph [ref=f4e275]: Swedish Massage
+                    - generic [ref=f4e276]:
+                      - generic [ref=f4e277]: 60 min
+                      - generic [ref=f4e281]: $88
+                    - generic [ref=f4e282]: Service
+                  - button "Default" [disabled] [ref=f4e283]
+                - generic [ref=f4e284]:
+                  - img "Sony" [ref=f4e286]
+                  - generic [ref=f4e287]:
+                    - paragraph [ref=f4e288]: Sony
+                    - generic [ref=f4e289]: "4.5"
+                    - generic [ref=f4e293]: Staff
+                  - button "Default" [disabled] [ref=f4e294]
+                - generic [ref=f4e295]:
+                  - paragraph [ref=f4e297]: May 2026
+                  - generic [ref=f4e298]:
+                    - generic [ref=f4e299]: May 22
+                    - generic [ref=f4e300]: 11:00 AM
+                  - generic [ref=f4e304]: Friday
+                  - button "Default" [disabled] [ref=f4e305]
+          - generic [ref=f4e306]:
+            - generic [ref=f4e313]:
+              - paragraph [ref=f4e314]: Booking Status
+              - paragraph [ref=f4e315]: Ongoing
+              - paragraph [ref=f4e316]: This appointment is upcoming.
+            - generic [ref=f4e317]:
+              - heading "Payment Details" [level=3] [ref=f4e322]
+              - generic [ref=f4e323]:
+                - generic [ref=f4e324]:
+                  - generic [ref=f4e325]: Service Price
+                  - generic [ref=f4e326]: $87
+                - generic [ref=f4e327]:
+                  - generic [ref=f4e328]: Taxes & fees
+                  - generic [ref=f4e329]: $9
+                - generic [ref=f4e330]:
+                  - generic [ref=f4e331]: Total Paid
+                  - generic [ref=f4e332]: $96
+              - generic [ref=f4e333]:
+                - generic [ref=f4e334]: Paid
+                - generic [ref=f4e337]:
+                  - generic [ref=f4e338]: Visa •••• 4242
+                  - generic [ref=f4e341]: May 22, 2026 · 11:00 AM
+            - generic [ref=f4e348]:
+              - paragraph [ref=f4e349]: Thank you
+              - paragraph [ref=f4e350]: Thank you for choosing Velvetbook! We look forward to serving you again.
+  - alert [ref=f4e351]

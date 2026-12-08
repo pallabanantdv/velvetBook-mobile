@@ -1,0 +1,11 @@
+# Static application audit
+
+Result: **not complete or ready for release**. Home is the only implemented website screen, and it remains a prototype. Deals, negotiation, My Bookings, organization detail and organization booking were discovered but not implemented or registered. Navigation to them does not work; unavailable actions show a notice. No new business screens were created during this audit.
+
+Home uses centralized colors/theme and shared buttons, fields, cards, chips, navigation and empty-state components. Mock provider data is separate from presentation. Local search, filters, sorting, save and hero swiping are implemented; many other actions remain unavailable. Debug showcase and example routes are guarded by `kDebugMode`.
+
+The source palette is partially represented but visual identity is not verified: original photos, logo, font and compact component layouts are missing. No Android screenshot comparison has been performed. Six requested logical viewport sizes were exercised in widget tests; device behavior, all accessibility states and actual visual parity remain unverified. See `RESPONSIVE_TEST_REPORT.md`, `VISUAL_AUDIT.md` and `UI_DIFFERENCES.md`.
+
+There is no observed app API call, real authentication, WebView or network image use. A dormant Dio client remains by earlier architecture instruction; it is network-layer code and thus the stricter requirement of no API integration code is not met. A targeted source scan found no obvious hardcoded credentials, but this is not a full security audit. No original assets are registered; placeholders and Material icons are used.
+
+Unused direct dependencies and an obsolete router file were removed; remaining direct dependencies are Flutter, provider, go_router and dio, plus flutter_test and flutter_lints for development. The Dio scaffold is deliberately retained as a previously requested architecture component. `flutter clean`, `flutter pub get`, `dart format lib test` and `flutter analyze` completed successfully; all 30 tests passed. The first `flutter build apk --release` reported files modified during build and was interrupted; a retry stalled in Gradle without producing an APK and was also interrupted. No successful release build is claimed. Android release signing currently uses debug keys and the example application ID; it is unsuitable for distribution.

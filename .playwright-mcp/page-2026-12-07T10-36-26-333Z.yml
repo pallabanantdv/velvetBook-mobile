@@ -1,0 +1,93 @@
+- generic [active] [ref=f2e1]:
+  - generic [ref=f2e7]:
+    - img "VelvetBook" [ref=f2e10]
+    - heading "VELVETBOOK" [level=1] [ref=f2e13]
+    - generic [ref=f2e14]:
+      - generic [ref=f2e15]: Beauty
+      - generic [ref=f2e16]: •
+      - generic [ref=f2e17]: Wellness
+      - generic [ref=f2e18]: •
+      - generic [ref=f2e19]: Yours
+  - banner [ref=f2e23]:
+    - generic [ref=f2e24]:
+      - generic [ref=f2e25]:
+        - img "Velvetbook" [ref=f2e26]
+        - generic [ref=f2e27]:
+          - heading "VELVETBOOK" [level=1] [ref=f2e28]
+          - generic [ref=f2e36]:
+            - generic [ref=f2e37]: Beauty
+            - generic [ref=f2e38]: •
+            - generic [ref=f2e39]: Wellness
+            - generic [ref=f2e40]: •
+            - generic [ref=f2e41]: Yours
+      - generic [ref=f2e43]:
+        - textbox "Search services, salons, spas..." [ref=f2e48]
+        - button "Enable location" [ref=f2e50]
+        - button "Open filters" [ref=f2e56]
+      - navigation "Primary navigation" [ref=f2e58]:
+        - link "Home" [ref=f2e59] [cursor=pointer]:
+          - /url: /home
+        - link "Deals" [ref=f2e60] [cursor=pointer]:
+          - /url: /deals
+        - link "Negotiation" [ref=f2e61] [cursor=pointer]:
+          - /url: /service-category/barber
+        - link "My Bookings" [ref=f2e62] [cursor=pointer]:
+          - /url: /mybooking
+      - generic [ref=f2e63]:
+        - button "Notifications" [ref=f2e65] [cursor=pointer]:
+          - generic [ref=f2e69]: "2"
+        - button [ref=f2e71]:
+          - img "Profile" [ref=f2e73]
+  - main [ref=f2e76]:
+    - generic [ref=f2e78]:
+      - generic [ref=f2e79]:
+        - button "Single Deals Best services at unbeatable prices" [ref=f2e80]:
+          - generic [ref=f2e85]:
+            - generic [ref=f2e86]: Single Deals
+            - generic [ref=f2e87]: Best services at unbeatable prices
+        - generic: OR
+        - button "Packages Curated combos for complete care" [ref=f2e88]:
+          - generic [ref=f2e94]:
+            - generic [ref=f2e95]: Packages
+            - generic [ref=f2e96]: Curated combos for complete care
+      - generic [ref=f2e107]:
+        - generic [ref=f2e108]: "0"
+        - generic [ref=f2e114]:
+          - paragraph [ref=f2e115]: Total
+          - paragraph [ref=f2e116]: $0.00
+          - paragraph [ref=f2e117]: 0 items
+        - button "View Cart" [ref=f2e118]
+    - button [aria-hidden]
+    - dialog [aria-hidden]:
+      - generic:
+        - heading [level=2]: Filters
+        - button
+      - generic:
+        - generic:
+          - button:
+            - generic:
+              - generic: Suburbs
+              - generic: All Suburbs
+        - generic:
+          - button:
+            - generic:
+              - generic: Languages
+              - generic: All Languages
+        - generic:
+          - button:
+            - generic:
+              - generic: Price
+              - generic: Any Price
+        - generic:
+          - button:
+            - generic:
+              - generic: Nationalities
+              - generic: All Nationalities
+        - generic:
+          - button:
+            - generic:
+              - generic: Sort by
+              - generic: Most Popular
+      - generic:
+        - button: Reset Filters
+        - button: Apply

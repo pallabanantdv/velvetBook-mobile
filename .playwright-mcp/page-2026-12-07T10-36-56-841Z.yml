@@ -1,0 +1,922 @@
+- generic [active] [ref=f6e1]:
+  - generic [ref=f6e35]:
+    - img "VelvetBook" [ref=f6e38]
+    - heading "VELVETBOOK" [level=1] [ref=f6e41]
+    - generic [ref=f6e42]:
+      - generic [ref=f6e43]: Beauty
+      - generic [ref=f6e44]: •
+      - generic [ref=f6e45]: Wellness
+      - generic [ref=f6e46]: •
+      - generic [ref=f6e47]: Yours
+  - banner [ref=f6e51]:
+    - generic [ref=f6e52]:
+      - generic [ref=f6e53]:
+        - img "Velvetbook" [ref=f6e54]
+        - generic [ref=f6e55]:
+          - heading "VELVETBOOK" [level=1] [ref=f6e56]
+          - generic [ref=f6e64]:
+            - generic [ref=f6e65]: Beauty
+            - generic [ref=f6e66]: •
+            - generic [ref=f6e67]: Wellness
+            - generic [ref=f6e68]: •
+            - generic [ref=f6e69]: Yours
+      - generic [ref=f6e71]:
+        - textbox "Search services, salons, spas..." [ref=f6e76]
+        - button "Enable location" [ref=f6e78]
+        - button "Open filters" [ref=f6e84]
+      - navigation "Primary navigation" [ref=f6e86]:
+        - link "Home" [ref=f6e87] [cursor=pointer]:
+          - /url: /home
+        - link "Deals" [ref=f6e88] [cursor=pointer]:
+          - /url: /deals
+        - link "Negotiation" [ref=f6e89] [cursor=pointer]:
+          - /url: /service-category/barber
+        - link "My Bookings" [ref=f6e90] [cursor=pointer]:
+          - /url: /mybooking
+      - generic [ref=f6e91]:
+        - button [ref=f6e93] [cursor=pointer]
+        - button "Notifications" [ref=f6e97] [cursor=pointer]:
+          - generic [ref=f6e101]: "2"
+        - button [ref=f6e103]:
+          - img "Profile" [ref=f6e105]
+  - main [ref=f6e108]:
+    - generic [ref=f6e109]:
+      - generic [ref=f6e110]:
+        - textbox "Search services, salons, spas..." [ref=f6e115]
+        - button "Enable location" [ref=f6e117]
+        - button "Open filters" [ref=f6e123]
+      - generic [ref=f6e125]:
+        - generic [ref=f6e126]:
+          - img "Glamour Salon" [ref=f6e127]
+          - button "Previous image" [ref=f6e128]
+          - button "Next image" [ref=f6e131]
+          - generic [ref=f6e134]:
+            - button "Timings" [ref=f6e136]
+            - button "Share" [ref=f6e140]
+        - generic [ref=f6e147]:
+          - img "Glamour Salon" [ref=f6e149]
+          - generic [ref=f6e150]:
+            - paragraph [ref=f6e151]: Glamour Salon
+            - generic [ref=f6e152]: Online
+          - button "Share salon" [ref=f6e157]
+        - generic [ref=f6e160]:
+          - button "Call Now" [ref=f6e161]
+          - button "Watch Video" [ref=f6e164]
+          - button "Book Now" [ref=f6e168]
+      - generic [ref=f6e172]:
+        - generic [ref=f6e173]:
+          - heading "Services" [level=2] [ref=f6e174]
+          - button "View All" [ref=f6e175]
+        - generic [ref=f6e179]:
+          - article [ref=f6e180]:
+            - generic [ref=f6e181]:
+              - img "Swedish Massage" [ref=f6e182]
+              - button "Select Swedish Massage" [ref=f6e183]
+            - generic [ref=f6e184]:
+              - paragraph [ref=f6e185]: Swedish Massage
+              - paragraph [ref=f6e186]: Premium treatment crafted for comfort.
+              - paragraph [ref=f6e187]: $99
+              - link "View" [ref=f6e189] [cursor=pointer]:
+                - /url: /specificservice/m1
+          - article [ref=f6e190]:
+            - generic [ref=f6e191]:
+              - img "Deep Tissue Massage" [ref=f6e192]
+              - button "Select Deep Tissue Massage" [ref=f6e193]
+            - generic [ref=f6e194]:
+              - paragraph [ref=f6e195]: Deep Tissue Massage
+              - paragraph [ref=f6e196]: Premium treatment crafted for comfort.
+              - paragraph [ref=f6e197]: $119
+              - link "View" [ref=f6e199] [cursor=pointer]:
+                - /url: /specificservice/m2
+          - article [ref=f6e200]:
+            - generic [ref=f6e201]:
+              - img "Hot Stone Massage" [ref=f6e202]
+              - button "Select Hot Stone Massage" [ref=f6e203]
+            - generic [ref=f6e204]:
+              - paragraph [ref=f6e205]: Hot Stone Massage
+              - paragraph [ref=f6e206]: Premium treatment crafted for comfort.
+              - paragraph [ref=f6e207]: $129
+              - link "View" [ref=f6e209] [cursor=pointer]:
+                - /url: /specificservice/m3
+          - article [ref=f6e210]:
+            - generic [ref=f6e211]:
+              - img "Prenatal Massage" [ref=f6e212]
+              - button "Select Prenatal Massage" [ref=f6e213]
+            - generic [ref=f6e214]:
+              - paragraph [ref=f6e215]: Prenatal Massage
+              - paragraph [ref=f6e216]: Premium treatment crafted for comfort.
+              - paragraph [ref=f6e217]: $109
+              - link "View" [ref=f6e219] [cursor=pointer]:
+                - /url: /specificservice/m4
+          - article [ref=f6e220]:
+            - generic [ref=f6e221]:
+              - img "Aromatherapy Massage" [ref=f6e222]
+              - button "Select Aromatherapy Massage" [ref=f6e223]
+            - generic [ref=f6e224]:
+              - paragraph [ref=f6e225]: Aromatherapy Massage
+              - paragraph [ref=f6e226]: Premium treatment crafted for comfort.
+              - paragraph [ref=f6e227]: $99
+              - link "View" [ref=f6e229] [cursor=pointer]:
+                - /url: /specificservice/m5
+          - article [ref=f6e230]:
+            - generic [ref=f6e231]:
+              - img "Couples Massage" [ref=f6e232]
+              - button "Select Couples Massage" [ref=f6e233]
+            - generic [ref=f6e234]:
+              - paragraph [ref=f6e235]: Couples Massage
+              - paragraph [ref=f6e236]: Premium treatment crafted for comfort.
+              - paragraph [ref=f6e237]: $189
+              - link "View" [ref=f6e239] [cursor=pointer]:
+                - /url: /specificservice/m6
+          - article [ref=f6e240]:
+            - generic [ref=f6e241]:
+              - img "Lymphatic Drainage" [ref=f6e242]
+              - button "Select Lymphatic Drainage" [ref=f6e243]
+            - generic [ref=f6e244]:
+              - paragraph [ref=f6e245]: Lymphatic Drainage
+              - paragraph [ref=f6e246]: Premium treatment crafted for comfort.
+              - paragraph [ref=f6e247]: $99
+              - link "View" [ref=f6e249] [cursor=pointer]:
+                - /url: /specificservice/m7
+          - article [ref=f6e250]:
+            - generic [ref=f6e251]:
+              - img "Reflexology" [ref=f6e252]
+              - button "Select Reflexology" [ref=f6e253]
+            - generic [ref=f6e254]:
+              - paragraph [ref=f6e255]: Reflexology
+              - paragraph [ref=f6e256]: Premium treatment crafted for comfort.
+              - paragraph [ref=f6e257]: $79
+              - link "View" [ref=f6e259] [cursor=pointer]:
+                - /url: /specificservice/m8
+          - article [ref=f6e260]:
+            - generic [ref=f6e261]:
+              - img "Indian Head Massage" [ref=f6e262]
+              - button "Select Indian Head Massage" [ref=f6e263]
+            - generic [ref=f6e264]:
+              - paragraph [ref=f6e265]: Indian Head Massage
+              - paragraph [ref=f6e266]: Premium treatment crafted for comfort.
+              - paragraph [ref=f6e267]: $69
+              - link "View" [ref=f6e269] [cursor=pointer]:
+                - /url: /specificservice/m9
+          - article [ref=f6e270]:
+            - generic [ref=f6e271]:
+              - img "Sports Massage" [ref=f6e272]
+              - button "Select Sports Massage" [ref=f6e273]
+            - generic [ref=f6e274]:
+              - paragraph [ref=f6e275]: Sports Massage
+              - paragraph [ref=f6e276]: Premium treatment crafted for comfort.
+              - paragraph [ref=f6e277]: $119
+              - link "View" [ref=f6e279] [cursor=pointer]:
+                - /url: /specificservice/m10
+          - article [ref=f6e280]:
+            - generic [ref=f6e281]:
+              - img "Thai Massage" [ref=f6e282]
+              - button "Select Thai Massage" [ref=f6e283]
+            - generic [ref=f6e284]:
+              - paragraph [ref=f6e285]: Thai Massage
+              - paragraph [ref=f6e286]: Premium treatment crafted for comfort.
+              - paragraph [ref=f6e287]: $109
+              - link "View" [ref=f6e289] [cursor=pointer]:
+                - /url: /specificservice/m11
+          - article [ref=f6e290]:
+            - generic [ref=f6e291]:
+              - img "Shiatsu Massage" [ref=f6e292]
+              - button "Select Shiatsu Massage" [ref=f6e293]
+            - generic [ref=f6e294]:
+              - paragraph [ref=f6e295]: Shiatsu Massage
+              - paragraph [ref=f6e296]: Premium treatment crafted for comfort.
+              - paragraph [ref=f6e297]: $99
+              - link "View" [ref=f6e299] [cursor=pointer]:
+                - /url: /specificservice/m12
+          - article [ref=f6e300]:
+            - generic [ref=f6e301]:
+              - img "Chair Massage" [ref=f6e302]
+              - button "Select Chair Massage" [ref=f6e303]
+            - generic [ref=f6e304]:
+              - paragraph [ref=f6e305]: Chair Massage
+              - paragraph [ref=f6e306]: Premium treatment crafted for comfort.
+              - paragraph [ref=f6e307]: $49
+              - link "View" [ref=f6e309] [cursor=pointer]:
+                - /url: /specificservice/m13
+          - article [ref=f6e310]:
+            - generic [ref=f6e311]:
+              - img "Cupping Therapy" [ref=f6e312]
+              - button "Select Cupping Therapy" [ref=f6e313]
+            - generic [ref=f6e314]:
+              - paragraph [ref=f6e315]: Cupping Therapy
+              - paragraph [ref=f6e316]: Premium treatment crafted for comfort.
+              - paragraph [ref=f6e317]: $89
+              - link "View" [ref=f6e319] [cursor=pointer]:
+                - /url: /specificservice/m14
+          - article [ref=f6e320]:
+            - generic [ref=f6e321]:
+              - img "Relaxation Massage" [ref=f6e322]
+              - button "Select Relaxation Massage" [ref=f6e323]
+            - generic [ref=f6e324]:
+              - paragraph [ref=f6e325]: Relaxation Massage
+              - paragraph [ref=f6e326]: Premium treatment crafted for comfort.
+              - paragraph [ref=f6e327]: $89
+              - link "View" [ref=f6e329] [cursor=pointer]:
+                - /url: /specificservice/m15
+          - article [ref=f6e330]:
+            - generic [ref=f6e331]:
+              - img "Classic Manicure" [ref=f6e332]
+              - button "Select Classic Manicure" [ref=f6e333]
+            - generic [ref=f6e334]:
+              - paragraph [ref=f6e335]: Classic Manicure
+              - paragraph [ref=f6e336]: Premium treatment crafted for comfort.
+              - paragraph [ref=f6e337]: $45
+              - link "View" [ref=f6e339] [cursor=pointer]:
+                - /url: /specificservice/n1
+          - article [ref=f6e340]:
+            - generic [ref=f6e341]:
+              - img "Gel Polish" [ref=f6e342]
+              - button "Select Gel Polish" [ref=f6e343]
+            - generic [ref=f6e344]:
+              - paragraph [ref=f6e345]: Gel Polish
+              - paragraph [ref=f6e346]: Premium treatment crafted for comfort.
+              - paragraph [ref=f6e347]: $55
+              - link "View" [ref=f6e349] [cursor=pointer]:
+                - /url: /specificservice/n2
+          - article [ref=f6e350]:
+            - generic [ref=f6e351]:
+              - img "Spa Pedicure" [ref=f6e352]
+              - button "Select Spa Pedicure" [ref=f6e353]
+            - generic [ref=f6e354]:
+              - paragraph [ref=f6e355]: Spa Pedicure
+              - paragraph [ref=f6e356]: Premium treatment crafted for comfort.
+              - paragraph [ref=f6e357]: $65
+              - link "View" [ref=f6e359] [cursor=pointer]:
+                - /url: /specificservice/n3
+          - article [ref=f6e360]:
+            - generic [ref=f6e361]:
+              - img "Acrylic Full Set" [ref=f6e362]
+              - button "Select Acrylic Full Set" [ref=f6e363]
+            - generic [ref=f6e364]:
+              - paragraph [ref=f6e365]: Acrylic Full Set
+              - paragraph [ref=f6e366]: Premium treatment crafted for comfort.
+              - paragraph [ref=f6e367]: $75
+              - link "View" [ref=f6e369] [cursor=pointer]:
+                - /url: /specificservice/n4
+          - article [ref=f6e370]:
+            - generic [ref=f6e371]:
+              - img "French Manicure" [ref=f6e372]
+              - button "Select French Manicure" [ref=f6e373]
+            - generic [ref=f6e374]:
+              - paragraph [ref=f6e375]: French Manicure
+              - paragraph [ref=f6e376]: Premium treatment crafted for comfort.
+              - paragraph [ref=f6e377]: $50
+              - link "View" [ref=f6e379] [cursor=pointer]:
+                - /url: /specificservice/n5
+          - article [ref=f6e380]:
+            - generic [ref=f6e381]:
+              - img "Nail Art Design" [ref=f6e382]
+              - button "Select Nail Art Design" [ref=f6e383]
+            - generic [ref=f6e384]:
+              - paragraph [ref=f6e385]: Nail Art Design
+              - paragraph [ref=f6e386]: Premium treatment crafted for comfort.
+              - paragraph [ref=f6e387]: $70
+              - link "View" [ref=f6e389] [cursor=pointer]:
+                - /url: /specificservice/n6
+          - article [ref=f6e390]:
+            - generic [ref=f6e391]:
+              - img "Paraffin Treatment" [ref=f6e392]
+              - button "Select Paraffin Treatment" [ref=f6e393]
+            - generic [ref=f6e394]:
+              - paragraph [ref=f6e395]: Paraffin Treatment
+              - paragraph [ref=f6e396]: Premium treatment crafted for comfort.
+              - paragraph [ref=f6e397]: $40
+              - link "View" [ref=f6e399] [cursor=pointer]:
+                - /url: /specificservice/n7
+          - article [ref=f6e400]:
+            - generic [ref=f6e401]:
+              - img "Dip Powder Nails" [ref=f6e402]
+              - button "Select Dip Powder Nails" [ref=f6e403]
+            - generic [ref=f6e404]:
+              - paragraph [ref=f6e405]: Dip Powder Nails
+              - paragraph [ref=f6e406]: Premium treatment crafted for comfort.
+              - paragraph [ref=f6e407]: $60
+              - link "View" [ref=f6e409] [cursor=pointer]:
+                - /url: /specificservice/n8
+          - article [ref=f6e410]:
+            - generic [ref=f6e411]:
+              - img "Express Mani-Pedi" [ref=f6e412]
+              - button "Select Express Mani-Pedi" [ref=f6e413]
+            - generic [ref=f6e414]:
+              - paragraph [ref=f6e415]: Express Mani-Pedi
+              - paragraph [ref=f6e416]: Premium treatment crafted for comfort.
+              - paragraph [ref=f6e417]: $85
+              - link "View" [ref=f6e419] [cursor=pointer]:
+                - /url: /specificservice/n9
+          - article [ref=f6e420]:
+            - generic [ref=f6e421]:
+              - img "Hydrating Facial" [ref=f6e422]
+              - button "Select Hydrating Facial" [ref=f6e423]
+            - generic [ref=f6e424]:
+              - paragraph [ref=f6e425]: Hydrating Facial
+              - paragraph [ref=f6e426]: Premium treatment crafted for comfort.
+              - paragraph [ref=f6e427]: $89
+              - link "View" [ref=f6e429] [cursor=pointer]:
+                - /url: /specificservice/f1
+          - article [ref=f6e430]:
+            - generic [ref=f6e431]:
+              - img "Anti-Aging Facial" [ref=f6e432]
+              - button "Select Anti-Aging Facial" [ref=f6e433]
+            - generic [ref=f6e434]:
+              - paragraph [ref=f6e435]: Anti-Aging Facial
+              - paragraph [ref=f6e436]: Premium treatment crafted for comfort.
+              - paragraph [ref=f6e437]: $119
+              - link "View" [ref=f6e439] [cursor=pointer]:
+                - /url: /specificservice/f2
+          - article [ref=f6e440]:
+            - generic [ref=f6e441]:
+              - img "Deep Cleansing Facial" [ref=f6e442]
+              - button "Select Deep Cleansing Facial" [ref=f6e443]
+            - generic [ref=f6e444]:
+              - paragraph [ref=f6e445]: Deep Cleansing Facial
+              - paragraph [ref=f6e446]: Premium treatment crafted for comfort.
+              - paragraph [ref=f6e447]: $95
+              - link "View" [ref=f6e449] [cursor=pointer]:
+                - /url: /specificservice/f3
+          - article [ref=f6e450]:
+            - generic [ref=f6e451]:
+              - img "Brightening Facial" [ref=f6e452]
+              - button "Select Brightening Facial" [ref=f6e453]
+            - generic [ref=f6e454]:
+              - paragraph [ref=f6e455]: Brightening Facial
+              - paragraph [ref=f6e456]: Premium treatment crafted for comfort.
+              - paragraph [ref=f6e457]: $99
+              - link "View" [ref=f6e459] [cursor=pointer]:
+                - /url: /specificservice/f4
+          - article [ref=f6e460]:
+            - generic [ref=f6e461]:
+              - img "Acne Treatment Facial" [ref=f6e462]
+              - button "Select Acne Treatment Facial" [ref=f6e463]
+            - generic [ref=f6e464]:
+              - paragraph [ref=f6e465]: Acne Treatment Facial
+              - paragraph [ref=f6e466]: Premium treatment crafted for comfort.
+              - paragraph [ref=f6e467]: $109
+              - link "View" [ref=f6e469] [cursor=pointer]:
+                - /url: /specificservice/f5
+          - article [ref=f6e470]:
+            - generic [ref=f6e471]:
+              - img "Collagen Boost Facial" [ref=f6e472]
+              - button "Select Collagen Boost Facial" [ref=f6e473]
+            - generic [ref=f6e474]:
+              - paragraph [ref=f6e475]: Collagen Boost Facial
+              - paragraph [ref=f6e476]: Premium treatment crafted for comfort.
+              - paragraph [ref=f6e477]: $129
+              - link "View" [ref=f6e479] [cursor=pointer]:
+                - /url: /specificservice/f6
+          - article [ref=f6e480]:
+            - generic [ref=f6e481]:
+              - img "Oxygen Facial" [ref=f6e482]
+              - button "Select Oxygen Facial" [ref=f6e483]
+            - generic [ref=f6e484]:
+              - paragraph [ref=f6e485]: Oxygen Facial
+              - paragraph [ref=f6e486]: Premium treatment crafted for comfort.
+              - paragraph [ref=f6e487]: $115
+              - link "View" [ref=f6e489] [cursor=pointer]:
+                - /url: /specificservice/f7
+          - article [ref=f6e490]:
+            - generic [ref=f6e491]:
+              - img "Microdermabrasion" [ref=f6e492]
+              - button "Select Microdermabrasion" [ref=f6e493]
+            - generic [ref=f6e494]:
+              - paragraph [ref=f6e495]: Microdermabrasion
+              - paragraph [ref=f6e496]: Premium treatment crafted for comfort.
+              - paragraph [ref=f6e497]: $105
+              - link "View" [ref=f6e499] [cursor=pointer]:
+                - /url: /specificservice/f8
+          - article [ref=f6e500]:
+            - generic [ref=f6e501]:
+              - img "LED Light Therapy" [ref=f6e502]
+              - button "Select LED Light Therapy" [ref=f6e503]
+            - generic [ref=f6e504]:
+              - paragraph [ref=f6e505]: LED Light Therapy
+              - paragraph [ref=f6e506]: Premium treatment crafted for comfort.
+              - paragraph [ref=f6e507]: $79
+              - link "View" [ref=f6e509] [cursor=pointer]:
+                - /url: /specificservice/f9
+          - article [ref=f6e510]:
+            - generic [ref=f6e511]:
+              - img "Haircut & Style" [ref=f6e512]
+              - button "Select Haircut & Style" [ref=f6e513]
+            - generic [ref=f6e514]:
+              - paragraph [ref=f6e515]: Haircut & Style
+              - paragraph [ref=f6e516]: Premium treatment crafted for comfort.
+              - paragraph [ref=f6e517]: $65
+              - link "View" [ref=f6e519] [cursor=pointer]:
+                - /url: /specificservice/h1
+          - article [ref=f6e520]:
+            - generic [ref=f6e521]:
+              - img "Blowout" [ref=f6e522]
+              - button "Select Blowout" [ref=f6e523]
+            - generic [ref=f6e524]:
+              - paragraph [ref=f6e525]: Blowout
+              - paragraph [ref=f6e526]: Premium treatment crafted for comfort.
+              - paragraph [ref=f6e527]: $45
+              - link "View" [ref=f6e529] [cursor=pointer]:
+                - /url: /specificservice/h2
+          - article [ref=f6e530]:
+            - generic [ref=f6e531]:
+              - img "Balayage Highlights" [ref=f6e532]
+              - button "Select Balayage Highlights" [ref=f6e533]
+            - generic [ref=f6e534]:
+              - paragraph [ref=f6e535]: Balayage Highlights
+              - paragraph [ref=f6e536]: Premium treatment crafted for comfort.
+              - paragraph [ref=f6e537]: $189
+              - link "View" [ref=f6e539] [cursor=pointer]:
+                - /url: /specificservice/h3
+          - article [ref=f6e540]:
+            - generic [ref=f6e541]:
+              - img "Keratin Treatment" [ref=f6e542]
+              - button "Select Keratin Treatment" [ref=f6e543]
+            - generic [ref=f6e544]:
+              - paragraph [ref=f6e545]: Keratin Treatment
+              - paragraph [ref=f6e546]: Premium treatment crafted for comfort.
+              - paragraph [ref=f6e547]: $249
+              - link "View" [ref=f6e549] [cursor=pointer]:
+                - /url: /specificservice/h4
+          - article [ref=f6e550]:
+            - generic [ref=f6e551]:
+              - img "Root Touch-Up" [ref=f6e552]
+              - button "Select Root Touch-Up" [ref=f6e553]
+            - generic [ref=f6e554]:
+              - paragraph [ref=f6e555]: Root Touch-Up
+              - paragraph [ref=f6e556]: Premium treatment crafted for comfort.
+              - paragraph [ref=f6e557]: $85
+              - link "View" [ref=f6e559] [cursor=pointer]:
+                - /url: /specificservice/h5
+          - article [ref=f6e560]:
+            - generic [ref=f6e561]:
+              - img "Deep Conditioning" [ref=f6e562]
+              - button "Select Deep Conditioning" [ref=f6e563]
+            - generic [ref=f6e564]:
+              - paragraph [ref=f6e565]: Deep Conditioning
+              - paragraph [ref=f6e566]: Premium treatment crafted for comfort.
+              - paragraph [ref=f6e567]: $55
+              - link "View" [ref=f6e569] [cursor=pointer]:
+                - /url: /specificservice/h6
+          - article [ref=f6e570]:
+            - generic [ref=f6e571]:
+              - img "Bridal Updo" [ref=f6e572]
+              - button "Select Bridal Updo" [ref=f6e573]
+            - generic [ref=f6e574]:
+              - paragraph [ref=f6e575]: Bridal Updo
+              - paragraph [ref=f6e576]: Premium treatment crafted for comfort.
+              - paragraph [ref=f6e577]: $120
+              - link "View" [ref=f6e579] [cursor=pointer]:
+                - /url: /specificservice/h7
+          - article [ref=f6e580]:
+            - generic [ref=f6e581]:
+              - img "Scalp Treatment" [ref=f6e582]
+              - button "Select Scalp Treatment" [ref=f6e583]
+            - generic [ref=f6e584]:
+              - paragraph [ref=f6e585]: Scalp Treatment
+              - paragraph [ref=f6e586]: Premium treatment crafted for comfort.
+              - paragraph [ref=f6e587]: $69
+              - link "View" [ref=f6e589] [cursor=pointer]:
+                - /url: /specificservice/h8
+          - article [ref=f6e590]:
+            - generic [ref=f6e591]:
+              - img "Kids Haircut" [ref=f6e592]
+              - button "Select Kids Haircut" [ref=f6e593]
+            - generic [ref=f6e594]:
+              - paragraph [ref=f6e595]: Kids Haircut
+              - paragraph [ref=f6e596]: Premium treatment crafted for comfort.
+              - paragraph [ref=f6e597]: $35
+              - link "View" [ref=f6e599] [cursor=pointer]:
+                - /url: /specificservice/h9
+          - article [ref=f6e600]:
+            - generic [ref=f6e601]:
+              - img "Bridal Makeup" [ref=f6e602]
+              - button "Select Bridal Makeup" [ref=f6e603]
+            - generic [ref=f6e604]:
+              - paragraph [ref=f6e605]: Bridal Makeup
+              - paragraph [ref=f6e606]: Premium treatment crafted for comfort.
+              - paragraph [ref=f6e607]: $150
+              - link "View" [ref=f6e609] [cursor=pointer]:
+                - /url: /specificservice/mk1
+          - article [ref=f6e610]:
+            - generic [ref=f6e611]:
+              - img "Evening Glam" [ref=f6e612]
+              - button "Select Evening Glam" [ref=f6e613]
+            - generic [ref=f6e614]:
+              - paragraph [ref=f6e615]: Evening Glam
+              - paragraph [ref=f6e616]: Premium treatment crafted for comfort.
+              - paragraph [ref=f6e617]: $95
+              - link "View" [ref=f6e619] [cursor=pointer]:
+                - /url: /specificservice/mk2
+          - article [ref=f6e620]:
+            - generic [ref=f6e621]:
+              - img "Natural Day Look" [ref=f6e622]
+              - button "Select Natural Day Look" [ref=f6e623]
+            - generic [ref=f6e624]:
+              - paragraph [ref=f6e625]: Natural Day Look
+              - paragraph [ref=f6e626]: Premium treatment crafted for comfort.
+              - paragraph [ref=f6e627]: $65
+              - link "View" [ref=f6e629] [cursor=pointer]:
+                - /url: /specificservice/mk3
+          - article [ref=f6e630]:
+            - generic [ref=f6e631]:
+              - img "Brow Shaping" [ref=f6e632]
+              - button "Select Brow Shaping" [ref=f6e633]
+            - generic [ref=f6e634]:
+              - paragraph [ref=f6e635]: Brow Shaping
+              - paragraph [ref=f6e636]: Premium treatment crafted for comfort.
+              - paragraph [ref=f6e637]: $35
+              - link "View" [ref=f6e639] [cursor=pointer]:
+                - /url: /specificservice/mk4
+          - article [ref=f6e640]:
+            - generic [ref=f6e641]:
+              - img "Lash Extensions" [ref=f6e642]
+              - button "Select Lash Extensions" [ref=f6e643]
+            - generic [ref=f6e644]:
+              - paragraph [ref=f6e645]: Lash Extensions
+              - paragraph [ref=f6e646]: Premium treatment crafted for comfort.
+              - paragraph [ref=f6e647]: $120
+              - link "View" [ref=f6e649] [cursor=pointer]:
+                - /url: /specificservice/mk5
+          - article [ref=f6e650]:
+            - generic [ref=f6e651]:
+              - img "Lash Lift & Tint" [ref=f6e652]
+              - button "Select Lash Lift & Tint" [ref=f6e653]
+            - generic [ref=f6e654]:
+              - paragraph [ref=f6e655]: Lash Lift & Tint
+              - paragraph [ref=f6e656]: Premium treatment crafted for comfort.
+              - paragraph [ref=f6e657]: $75
+              - link "View" [ref=f6e659] [cursor=pointer]:
+                - /url: /specificservice/mk6
+          - article [ref=f6e660]:
+            - generic [ref=f6e661]:
+              - img "Party Makeup" [ref=f6e662]
+              - button "Select Party Makeup" [ref=f6e663]
+            - generic [ref=f6e664]:
+              - paragraph [ref=f6e665]: Party Makeup
+              - paragraph [ref=f6e666]: Premium treatment crafted for comfort.
+              - paragraph [ref=f6e667]: $85
+              - link "View" [ref=f6e669] [cursor=pointer]:
+                - /url: /specificservice/mk7
+          - article [ref=f6e670]:
+            - generic [ref=f6e671]:
+              - img "Brow Lamination" [ref=f6e672]
+              - button "Select Brow Lamination" [ref=f6e673]
+            - generic [ref=f6e674]:
+              - paragraph [ref=f6e675]: Brow Lamination
+              - paragraph [ref=f6e676]: Premium treatment crafted for comfort.
+              - paragraph [ref=f6e677]: $55
+              - link "View" [ref=f6e679] [cursor=pointer]:
+                - /url: /specificservice/mk8
+          - article [ref=f6e680]:
+            - generic [ref=f6e681]:
+              - img "Makeup Lesson" [ref=f6e682]
+              - button "Select Makeup Lesson" [ref=f6e683]
+            - generic [ref=f6e684]:
+              - paragraph [ref=f6e685]: Makeup Lesson
+              - paragraph [ref=f6e686]: Premium treatment crafted for comfort.
+              - paragraph [ref=f6e687]: $99
+              - link "View" [ref=f6e689] [cursor=pointer]:
+                - /url: /specificservice/mk9
+          - article [ref=f6e690]:
+            - generic [ref=f6e691]:
+              - img "Full Body Wax" [ref=f6e692]
+              - button "Select Full Body Wax" [ref=f6e693]
+            - generic [ref=f6e694]:
+              - paragraph [ref=f6e695]: Full Body Wax
+              - paragraph [ref=f6e696]: Premium treatment crafted for comfort.
+              - paragraph [ref=f6e697]: $99
+              - link "View" [ref=f6e699] [cursor=pointer]:
+                - /url: /specificservice/wx1
+          - article [ref=f6e700]:
+            - generic [ref=f6e701]:
+              - img "Brazilian Wax" [ref=f6e702]
+              - button "Select Brazilian Wax" [ref=f6e703]
+            - generic [ref=f6e704]:
+              - paragraph [ref=f6e705]: Brazilian Wax
+              - paragraph [ref=f6e706]: Premium treatment crafted for comfort.
+              - paragraph [ref=f6e707]: $65
+              - link "View" [ref=f6e709] [cursor=pointer]:
+                - /url: /specificservice/wx2
+          - article [ref=f6e710]:
+            - generic [ref=f6e711]:
+              - img "Leg Wax" [ref=f6e712]
+              - button "Select Leg Wax" [ref=f6e713]
+            - generic [ref=f6e714]:
+              - paragraph [ref=f6e715]: Leg Wax
+              - paragraph [ref=f6e716]: Premium treatment crafted for comfort.
+              - paragraph [ref=f6e717]: $55
+              - link "View" [ref=f6e719] [cursor=pointer]:
+                - /url: /specificservice/wx3
+          - article [ref=f6e720]:
+            - generic [ref=f6e721]:
+              - img "Arm Wax" [ref=f6e722]
+              - button "Select Arm Wax" [ref=f6e723]
+            - generic [ref=f6e724]:
+              - paragraph [ref=f6e725]: Arm Wax
+              - paragraph [ref=f6e726]: Premium treatment crafted for comfort.
+              - paragraph [ref=f6e727]: $40
+              - link "View" [ref=f6e729] [cursor=pointer]:
+                - /url: /specificservice/wx4
+          - article [ref=f6e730]:
+            - generic [ref=f6e731]:
+              - img "Underarm Wax" [ref=f6e732]
+              - button "Select Underarm Wax" [ref=f6e733]
+            - generic [ref=f6e734]:
+              - paragraph [ref=f6e735]: Underarm Wax
+              - paragraph [ref=f6e736]: Premium treatment crafted for comfort.
+              - paragraph [ref=f6e737]: $25
+              - link "View" [ref=f6e739] [cursor=pointer]:
+                - /url: /specificservice/wx5
+          - article [ref=f6e740]:
+            - generic [ref=f6e741]:
+              - img "Bikini Wax" [ref=f6e742]
+              - button "Select Bikini Wax" [ref=f6e743]
+            - generic [ref=f6e744]:
+              - paragraph [ref=f6e745]: Bikini Wax
+              - paragraph [ref=f6e746]: Premium treatment crafted for comfort.
+              - paragraph [ref=f6e747]: $45
+              - link "View" [ref=f6e749] [cursor=pointer]:
+                - /url: /specificservice/wx6
+          - article [ref=f6e750]:
+            - generic [ref=f6e751]:
+              - img "Back Wax" [ref=f6e752]
+              - button "Select Back Wax" [ref=f6e753]
+            - generic [ref=f6e754]:
+              - paragraph [ref=f6e755]: Back Wax
+              - paragraph [ref=f6e756]: Premium treatment crafted for comfort.
+              - paragraph [ref=f6e757]: $50
+              - link "View" [ref=f6e759] [cursor=pointer]:
+                - /url: /specificservice/wx7
+          - article [ref=f6e760]:
+            - generic [ref=f6e761]:
+              - img "Chest Wax" [ref=f6e762]
+              - button "Select Chest Wax" [ref=f6e763]
+            - generic [ref=f6e764]:
+              - paragraph [ref=f6e765]: Chest Wax
+              - paragraph [ref=f6e766]: Premium treatment crafted for comfort.
+              - paragraph [ref=f6e767]: $45
+              - link "View" [ref=f6e769] [cursor=pointer]:
+                - /url: /specificservice/wx8
+          - article [ref=f6e770]:
+            - generic [ref=f6e771]:
+              - img "Facial Wax" [ref=f6e772]
+              - button "Select Facial Wax" [ref=f6e773]
+            - generic [ref=f6e774]:
+              - paragraph [ref=f6e775]: Facial Wax
+              - paragraph [ref=f6e776]: Premium treatment crafted for comfort.
+              - paragraph [ref=f6e777]: $30
+              - link "View" [ref=f6e779] [cursor=pointer]:
+                - /url: /specificservice/wx9
+          - article [ref=f6e780]:
+            - generic [ref=f6e781]:
+              - img "Spa Day Package" [ref=f6e782]
+              - button "Select Spa Day Package" [ref=f6e783]
+            - generic [ref=f6e784]:
+              - paragraph [ref=f6e785]: Spa Day Package
+              - paragraph [ref=f6e786]: Premium treatment crafted for comfort.
+              - paragraph [ref=f6e787]: $249
+              - link "View" [ref=f6e789] [cursor=pointer]:
+                - /url: /specificservice/pp1
+          - article [ref=f6e790]:
+            - generic [ref=f6e791]:
+              - img "Couples Retreat" [ref=f6e792]
+              - button "Select Couples Retreat" [ref=f6e793]
+            - generic [ref=f6e794]:
+              - paragraph [ref=f6e795]: Couples Retreat
+              - paragraph [ref=f6e796]: Premium treatment crafted for comfort.
+              - paragraph [ref=f6e797]: $399
+              - link "View" [ref=f6e799] [cursor=pointer]:
+                - /url: /specificservice/pp2
+          - article [ref=f6e800]:
+            - generic [ref=f6e801]:
+              - img "Mother & Daughter" [ref=f6e802]
+              - button "Select Mother & Daughter" [ref=f6e803]
+            - generic [ref=f6e804]:
+              - paragraph [ref=f6e805]: Mother & Daughter
+              - paragraph [ref=f6e806]: Premium treatment crafted for comfort.
+              - paragraph [ref=f6e807]: $299
+              - link "View" [ref=f6e809] [cursor=pointer]:
+                - /url: /specificservice/pp3
+          - article [ref=f6e810]:
+            - generic [ref=f6e811]:
+              - img "Birthday Bliss" [ref=f6e812]
+              - button "Select Birthday Bliss" [ref=f6e813]
+            - generic [ref=f6e814]:
+              - paragraph [ref=f6e815]: Birthday Bliss
+              - paragraph [ref=f6e816]: Premium treatment crafted for comfort.
+              - paragraph [ref=f6e817]: $199
+              - link "View" [ref=f6e819] [cursor=pointer]:
+                - /url: /specificservice/pp4
+          - article [ref=f6e820]:
+            - generic [ref=f6e821]:
+              - img "Girls Day Out" [ref=f6e822]
+              - button "Select Girls Day Out" [ref=f6e823]
+            - generic [ref=f6e824]:
+              - paragraph [ref=f6e825]: Girls Day Out
+              - paragraph [ref=f6e826]: Premium treatment crafted for comfort.
+              - paragraph [ref=f6e827]: $349
+              - link "View" [ref=f6e829] [cursor=pointer]:
+                - /url: /specificservice/pp5
+          - article [ref=f6e830]:
+            - generic [ref=f6e831]:
+              - img "Luxury Escape" [ref=f6e832]
+              - button "Select Luxury Escape" [ref=f6e833]
+            - generic [ref=f6e834]:
+              - paragraph [ref=f6e835]: Luxury Escape
+              - paragraph [ref=f6e836]: Premium treatment crafted for comfort.
+              - paragraph [ref=f6e837]: $449
+              - link "View" [ref=f6e839] [cursor=pointer]:
+                - /url: /specificservice/pp6
+          - article [ref=f6e840]:
+            - generic [ref=f6e841]:
+              - img "Mini Pamper" [ref=f6e842]
+              - button "Select Mini Pamper" [ref=f6e843]
+            - generic [ref=f6e844]:
+              - paragraph [ref=f6e845]: Mini Pamper
+              - paragraph [ref=f6e846]: Premium treatment crafted for comfort.
+              - paragraph [ref=f6e847]: $129
+              - link "View" [ref=f6e849] [cursor=pointer]:
+                - /url: /specificservice/pp7
+          - article [ref=f6e850]:
+            - generic [ref=f6e851]:
+              - img "Weekend Wellness" [ref=f6e852]
+              - button "Select Weekend Wellness" [ref=f6e853]
+            - generic [ref=f6e854]:
+              - paragraph [ref=f6e855]: Weekend Wellness
+              - paragraph [ref=f6e856]: Premium treatment crafted for comfort.
+              - paragraph [ref=f6e857]: $279
+              - link "View" [ref=f6e859] [cursor=pointer]:
+                - /url: /specificservice/pp8
+          - article [ref=f6e860]:
+            - generic [ref=f6e861]:
+              - img "Royal Treatment" [ref=f6e862]
+              - button "Select Royal Treatment" [ref=f6e863]
+            - generic [ref=f6e864]:
+              - paragraph [ref=f6e865]: Royal Treatment
+              - paragraph [ref=f6e866]: Premium treatment crafted for comfort.
+              - paragraph [ref=f6e867]: $499
+              - link "View" [ref=f6e869] [cursor=pointer]:
+                - /url: /specificservice/pp9
+          - article [ref=f6e870]:
+            - generic [ref=f6e871]:
+              - img "Aromatherapy Session" [ref=f6e872]
+              - button "Select Aromatherapy Session" [ref=f6e873]
+            - generic [ref=f6e874]:
+              - paragraph [ref=f6e875]: Aromatherapy Session
+              - paragraph [ref=f6e876]: Premium treatment crafted for comfort.
+              - paragraph [ref=f6e877]: $79
+              - link "View" [ref=f6e879] [cursor=pointer]:
+                - /url: /specificservice/wl1
+          - article [ref=f6e880]:
+            - generic [ref=f6e881]:
+              - img "Meditation & Breath" [ref=f6e882]
+              - button "Select Meditation & Breath" [ref=f6e883]
+            - generic [ref=f6e884]:
+              - paragraph [ref=f6e885]: Meditation & Breath
+              - paragraph [ref=f6e886]: Premium treatment crafted for comfort.
+              - paragraph [ref=f6e887]: $59
+              - link "View" [ref=f6e889] [cursor=pointer]:
+                - /url: /specificservice/wl2
+          - article [ref=f6e890]:
+            - generic [ref=f6e891]:
+              - img "Sound Healing" [ref=f6e892]
+              - button "Select Sound Healing" [ref=f6e893]
+            - generic [ref=f6e894]:
+              - paragraph [ref=f6e895]: Sound Healing
+              - paragraph [ref=f6e896]: Premium treatment crafted for comfort.
+              - paragraph [ref=f6e897]: $89
+              - link "View" [ref=f6e899] [cursor=pointer]:
+                - /url: /specificservice/wl3
+          - article [ref=f6e900]:
+            - generic [ref=f6e901]:
+              - img "Yoga Stretch" [ref=f6e902]
+              - button "Select Yoga Stretch" [ref=f6e903]
+            - generic [ref=f6e904]:
+              - paragraph [ref=f6e905]: Yoga Stretch
+              - paragraph [ref=f6e906]: Premium treatment crafted for comfort.
+              - paragraph [ref=f6e907]: $65
+              - link "View" [ref=f6e909] [cursor=pointer]:
+                - /url: /specificservice/wl4
+          - article [ref=f6e910]:
+            - generic [ref=f6e911]:
+              - img "Reiki Healing" [ref=f6e912]
+              - button "Select Reiki Healing" [ref=f6e913]
+            - generic [ref=f6e914]:
+              - paragraph [ref=f6e915]: Reiki Healing
+              - paragraph [ref=f6e916]: Premium treatment crafted for comfort.
+              - paragraph [ref=f6e917]: $95
+              - link "View" [ref=f6e919] [cursor=pointer]:
+                - /url: /specificservice/wl5
+          - article [ref=f6e920]:
+            - generic [ref=f6e921]:
+              - img "Sauna & Steam" [ref=f6e922]
+              - button "Select Sauna & Steam" [ref=f6e923]
+            - generic [ref=f6e924]:
+              - paragraph [ref=f6e925]: Sauna & Steam
+              - paragraph [ref=f6e926]: Premium treatment crafted for comfort.
+              - paragraph [ref=f6e927]: $45
+              - link "View" [ref=f6e929] [cursor=pointer]:
+                - /url: /specificservice/wl6
+          - article [ref=f6e930]:
+            - generic [ref=f6e931]:
+              - img "Detox Wrap" [ref=f6e932]
+              - button "Select Detox Wrap" [ref=f6e933]
+            - generic [ref=f6e934]:
+              - paragraph [ref=f6e935]: Detox Wrap
+              - paragraph [ref=f6e936]: Premium treatment crafted for comfort.
+              - paragraph [ref=f6e937]: $109
+              - link "View" [ref=f6e939] [cursor=pointer]:
+                - /url: /specificservice/wl7
+          - article [ref=f6e940]:
+            - generic [ref=f6e941]:
+              - img "Energy Balance" [ref=f6e942]
+              - button "Select Energy Balance" [ref=f6e943]
+            - generic [ref=f6e944]:
+              - paragraph [ref=f6e945]: Energy Balance
+              - paragraph [ref=f6e946]: Premium treatment crafted for comfort.
+              - paragraph [ref=f6e947]: $85
+              - link "View" [ref=f6e949] [cursor=pointer]:
+                - /url: /specificservice/wl8
+          - article [ref=f6e950]:
+            - generic [ref=f6e951]:
+              - img "Holistic Consult" [ref=f6e952]
+              - button "Select Holistic Consult" [ref=f6e953]
+            - generic [ref=f6e954]:
+              - paragraph [ref=f6e955]: Holistic Consult
+              - paragraph [ref=f6e956]: Premium treatment crafted for comfort.
+              - paragraph [ref=f6e957]: $69
+              - link "View" [ref=f6e959] [cursor=pointer]:
+                - /url: /specificservice/wl9
+        - button "Select services to continue" [disabled] [ref=f6e961]
+      - generic [ref=f6e967]:
+        - generic [ref=f6e968]:
+          - heading "Staff" [level=2] [ref=f6e969]
+          - button "View All" [ref=f6e970]
+        - generic [ref=f6e974]:
+          - article [ref=f6e975]:
+            - generic [ref=f6e976]:
+              - link "Sony":
+                - /url: /specificexpert/e1
+                - img "Sony" [ref=f6e977] [cursor=pointer]
+            - generic [ref=f6e978]:
+              - paragraph [ref=f6e979]:
+                - link "Sony" [ref=f6e980] [cursor=pointer]:
+                  - /url: /specificexpert/e1
+              - link [ref=f6e981] [cursor=pointer]:
+                - /url: /specificexpert/e1
+                - paragraph [ref=f6e982]: 5 Years Experience
+              - button "Select" [ref=f6e984]
+          - article [ref=f6e985]:
+            - generic [ref=f6e986]:
+              - link "Jesai":
+                - /url: /specificexpert/e1
+                - img "Jesai" [ref=f6e987] [cursor=pointer]
+            - generic [ref=f6e988]:
+              - paragraph [ref=f6e989]:
+                - link "Jesai" [ref=f6e990] [cursor=pointer]:
+                  - /url: /specificexpert/e1
+              - link [ref=f6e991] [cursor=pointer]:
+                - /url: /specificexpert/e1
+                - paragraph [ref=f6e992]: 5 Years Experience
+              - button "Select" [ref=f6e994]
+          - article [ref=f6e995]:
+            - generic [ref=f6e996]:
+              - link "Sami":
+                - /url: /specificexpert/e1
+                - img "Sami" [ref=f6e997] [cursor=pointer]
+            - generic [ref=f6e998]:
+              - paragraph [ref=f6e999]:
+                - link "Sami" [ref=f6e1000] [cursor=pointer]:
+                  - /url: /specificexpert/e1
+              - link [ref=f6e1001] [cursor=pointer]:
+                - /url: /specificexpert/e1
+                - paragraph [ref=f6e1002]: 5 Years Experience
+              - button "Select" [ref=f6e1004]
+          - article [ref=f6e1005]:
+            - generic [ref=f6e1006]:
+              - link "Samar":
+                - /url: /specificexpert/e1
+                - img "Samar" [ref=f6e1007] [cursor=pointer]
+            - generic [ref=f6e1008]:
+              - paragraph [ref=f6e1009]:
+                - link "Samar" [ref=f6e1010] [cursor=pointer]:
+                  - /url: /specificexpert/e1
+              - link [ref=f6e1011] [cursor=pointer]:
+                - /url: /specificexpert/e1
+                - paragraph [ref=f6e1012]: 5 Years Experience
+              - button "Select" [ref=f6e1014]
+      - generic [ref=f6e1015]:
+        - generic [ref=f6e1016]:
+          - heading "Reviews" [level=2] [ref=f6e1017]
+          - button "View All" [ref=f6e1018]
+        - article [ref=f6e1022]:
+          - generic [ref=f6e1023]:
+            - img "Daniel K." [ref=f6e1025]
+            - generic [ref=f6e1026]:
+              - generic [ref=f6e1027]:
+                - paragraph [ref=f6e1028]: Daniel K.
+                - button "More options" [ref=f6e1029]
+              - generic [ref=f6e1034]: 2 days ago
+          - paragraph [ref=f6e1047]: Amazing experience. The ambiance was so relaxing and the sessions were pure bliss.
+  - alert [ref=f6e1048]

@@ -1,0 +1,243 @@
+- generic [active] [ref=f18e1]:
+  - generic [ref=f18e35]:
+    - img "VelvetBook" [ref=f18e38]
+    - heading "VELVETBOOK" [level=1] [ref=f18e41]
+    - generic [ref=f18e42]:
+      - generic [ref=f18e43]: Beauty
+      - generic [ref=f18e44]: •
+      - generic [ref=f18e45]: Wellness
+      - generic [ref=f18e46]: •
+      - generic [ref=f18e47]: Yours
+  - banner [ref=f18e51]:
+    - generic [ref=f18e52]:
+      - generic [ref=f18e53]:
+        - img "Velvetbook" [ref=f18e54]
+        - generic [ref=f18e55]:
+          - heading "VELVETBOOK" [level=1] [ref=f18e56]
+          - generic [ref=f18e64]:
+            - generic [ref=f18e65]: Beauty
+            - generic [ref=f18e66]: •
+            - generic [ref=f18e67]: Wellness
+            - generic [ref=f18e68]: •
+            - generic [ref=f18e69]: Yours
+      - generic [ref=f18e70]:
+        - button "Notifications" [ref=f18e72] [cursor=pointer]:
+          - generic [ref=f18e76]: "2"
+        - button [ref=f18e78]:
+          - img "Profile" [ref=f18e80]
+  - main [ref=f18e83]:
+    - generic [ref=f18e84]:
+      - generic [ref=f18e85]:
+        - textbox "Search services, salons, spas..." [ref=f18e90]
+        - button "Enable location" [ref=f18e92]
+        - button "Open filters" [ref=f18e98]
+      - generic [ref=f18e100]:
+        - generic [ref=f18e101]:
+          - img "Glamour Salon" [ref=f18e102]
+          - button "Previous image" [ref=f18e103]
+          - button "Next image" [ref=f18e106]
+          - generic [ref=f18e109]:
+            - button "Timings" [ref=f18e111]
+            - button "Share" [ref=f18e115]
+        - generic [ref=f18e122]:
+          - img "Glamour Salon" [ref=f18e124]
+          - generic [ref=f18e125]:
+            - paragraph [ref=f18e126]: Glamour Salon
+            - generic [ref=f18e127]: Online
+          - button "Share salon" [ref=f18e132]
+        - generic [ref=f18e135]:
+          - button "Call Now" [ref=f18e136]
+          - button "Watch Video" [ref=f18e139]
+          - button "Book Now" [ref=f18e143]
+      - generic [ref=f18e147]:
+        - generic [ref=f18e148]:
+          - generic [ref=f18e149]:
+            - button "Massage Therapy" [ref=f18e151]
+            - button "Nail Care" [ref=f18e159]
+            - button "Facials & Skincare" [ref=f18e167]
+            - button "Hair Services" [ref=f18e175]
+            - button "Makeup & Brows" [ref=f18e184]
+            - button "Waxing & Body Care" [ref=f18e193]
+            - button "Pamper Packages" [ref=f18e199]
+            - button "Wellness" [ref=f18e206]
+          - button "Next category" [ref=f18e211]
+        - generic [ref=f18e214]:
+          - generic [ref=f18e215]:
+            - heading "Select Services" [level=2] [ref=f18e216]
+            - paragraph [ref=f18e217]: Massage Therapy • 15 available
+          - button "View All" [ref=f18e218]
+        - generic [ref=f18e222]:
+          - article [ref=f18e223]:
+            - button "View images for Swedish Massage" [ref=f18e224]:
+              - img "Swedish Massage" [ref=f18e225]
+            - generic [ref=f18e226]:
+              - heading [level=3] [ref=f18e227]:
+                - button "Swedish Massage" [ref=f18e228]
+              - generic [ref=f18e229]:
+                - generic [ref=f18e230]:
+                  - paragraph [ref=f18e231]: $99
+                  - generic [ref=f18e232]: 60 min
+                - button "Select Swedish Massage" [ref=f18e237]
+          - article [ref=f18e239]:
+            - button "View images for Deep Tissue Massage" [ref=f18e240]:
+              - img "Deep Tissue Massage" [ref=f18e241]
+            - generic [ref=f18e242]:
+              - heading [level=3] [ref=f18e243]:
+                - button "Deep Tissue Massage" [ref=f18e244]
+              - generic [ref=f18e245]:
+                - generic [ref=f18e246]:
+                  - paragraph [ref=f18e247]: $119
+                  - generic [ref=f18e248]: 75 min
+                - button "Select Deep Tissue Massage" [ref=f18e253]
+          - article [ref=f18e255]:
+            - button "View images for Hot Stone Massage" [ref=f18e256]:
+              - img "Hot Stone Massage" [ref=f18e257]
+            - generic [ref=f18e258]:
+              - heading [level=3] [ref=f18e259]:
+                - button "Hot Stone Massage" [ref=f18e260]
+              - generic [ref=f18e261]:
+                - generic [ref=f18e262]:
+                  - paragraph [ref=f18e263]: $129
+                  - generic [ref=f18e264]: 90 min
+                - button "Select Hot Stone Massage" [ref=f18e269]
+          - article [ref=f18e271]:
+            - button "View images for Prenatal Massage" [ref=f18e272]:
+              - img "Prenatal Massage" [ref=f18e273]
+            - generic [ref=f18e274]:
+              - heading [level=3] [ref=f18e275]:
+                - button "Prenatal Massage" [ref=f18e276]
+              - generic [ref=f18e277]:
+                - generic [ref=f18e278]:
+                  - paragraph [ref=f18e279]: $109
+                  - generic [ref=f18e280]: 60 min
+                - button "Select Prenatal Massage" [ref=f18e285]
+          - article [ref=f18e287]:
+            - button "View images for Aromatherapy Massage" [ref=f18e288]:
+              - img "Aromatherapy Massage" [ref=f18e289]
+            - generic [ref=f18e290]:
+              - heading [level=3] [ref=f18e291]:
+                - button "Aromatherapy Massage" [ref=f18e292]
+              - generic [ref=f18e293]:
+                - generic [ref=f18e294]:
+                  - paragraph [ref=f18e295]: $99
+                  - generic [ref=f18e296]: 60 min
+                - button "Select Aromatherapy Massage" [ref=f18e301]
+          - article [ref=f18e303]:
+            - button "View images for Couples Massage" [ref=f18e304]:
+              - img "Couples Massage" [ref=f18e305]
+            - generic [ref=f18e306]:
+              - heading [level=3] [ref=f18e307]:
+                - button "Couples Massage" [ref=f18e308]
+              - generic [ref=f18e309]:
+                - generic [ref=f18e310]:
+                  - paragraph [ref=f18e311]: $189
+                  - generic [ref=f18e312]: 90 min
+                - button "Select Couples Massage" [ref=f18e317]
+          - article [ref=f18e319]:
+            - button "View images for Lymphatic Drainage" [ref=f18e320]:
+              - img "Lymphatic Drainage" [ref=f18e321]
+            - generic [ref=f18e322]:
+              - heading [level=3] [ref=f18e323]:
+                - button "Lymphatic Drainage" [ref=f18e324]
+              - generic [ref=f18e325]:
+                - generic [ref=f18e326]:
+                  - paragraph [ref=f18e327]: $99
+                  - generic [ref=f18e328]: 60 min
+                - button "Select Lymphatic Drainage" [ref=f18e333]
+          - article [ref=f18e335]:
+            - button "View images for Reflexology" [ref=f18e336]:
+              - img "Reflexology" [ref=f18e337]
+            - generic [ref=f18e338]:
+              - heading [level=3] [ref=f18e339]:
+                - button "Reflexology" [ref=f18e340]
+              - generic [ref=f18e341]:
+                - generic [ref=f18e342]:
+                  - paragraph [ref=f18e343]: $79
+                  - generic [ref=f18e344]: 45 min
+                - button "Select Reflexology" [ref=f18e349]
+        - generic [ref=f18e351]:
+          - button "Back" [disabled] [ref=f18e352]
+          - generic [ref=f18e356]:
+            - button "1" [ref=f18e357]
+            - button "2" [ref=f18e358]
+          - button "Next" [ref=f18e359]
+        - button "Select services to continue" [disabled] [ref=f18e364]
+      - generic [ref=f18e370]:
+        - generic [ref=f18e371]:
+          - heading "Staff" [level=2] [ref=f18e372]
+          - button "View All" [ref=f18e373]
+        - generic [ref=f18e377]:
+          - article [ref=f18e378]:
+            - generic [ref=f18e379]:
+              - link "Sony":
+                - /url: /specificexpert/e1
+                - img "Sony" [ref=f18e380] [cursor=pointer]
+            - generic [ref=f18e381]:
+              - paragraph [ref=f18e382]:
+                - link "Sony" [ref=f18e383] [cursor=pointer]:
+                  - /url: /specificexpert/e1
+              - link [ref=f18e384] [cursor=pointer]:
+                - /url: /specificexpert/e1
+                - paragraph [ref=f18e385]: 5 Years Experience
+              - button "Select" [ref=f18e387]
+          - article [ref=f18e388]:
+            - generic [ref=f18e389]:
+              - link "Jesai":
+                - /url: /specificexpert/e1
+                - img "Jesai" [ref=f18e390] [cursor=pointer]
+            - generic [ref=f18e391]:
+              - paragraph [ref=f18e392]:
+                - link "Jesai" [ref=f18e393] [cursor=pointer]:
+                  - /url: /specificexpert/e1
+              - link [ref=f18e394] [cursor=pointer]:
+                - /url: /specificexpert/e1
+                - paragraph [ref=f18e395]: 5 Years Experience
+              - button "Select" [ref=f18e397]
+          - article [ref=f18e398]:
+            - generic [ref=f18e399]:
+              - link "Sami":
+                - /url: /specificexpert/e1
+                - img "Sami" [ref=f18e400] [cursor=pointer]
+            - generic [ref=f18e401]:
+              - paragraph [ref=f18e402]:
+                - link "Sami" [ref=f18e403] [cursor=pointer]:
+                  - /url: /specificexpert/e1
+              - link [ref=f18e404] [cursor=pointer]:
+                - /url: /specificexpert/e1
+                - paragraph [ref=f18e405]: 5 Years Experience
+              - button "Select" [ref=f18e407]
+          - article [ref=f18e408]:
+            - generic [ref=f18e409]:
+              - link "Samar":
+                - /url: /specificexpert/e1
+                - img "Samar" [ref=f18e410] [cursor=pointer]
+            - generic [ref=f18e411]:
+              - paragraph [ref=f18e412]:
+                - link "Samar" [ref=f18e413] [cursor=pointer]:
+                  - /url: /specificexpert/e1
+              - link [ref=f18e414] [cursor=pointer]:
+                - /url: /specificexpert/e1
+                - paragraph [ref=f18e415]: 5 Years Experience
+              - button "Select" [ref=f18e417]
+      - generic [ref=f18e418]:
+        - generic [ref=f18e419]:
+          - heading "Reviews" [level=2] [ref=f18e420]
+          - button "View All" [ref=f18e421]
+        - article [ref=f18e425]:
+          - generic [ref=f18e426]:
+            - img "Daniel K." [ref=f18e428]
+            - generic [ref=f18e429]:
+              - generic [ref=f18e430]:
+                - paragraph [ref=f18e431]: Daniel K.
+                - button "More options" [ref=f18e432]
+              - generic [ref=f18e437]: 2 days ago
+          - paragraph [ref=f18e450]: Amazing experience. The ambiance was so relaxing and the sessions were pure bliss.
+  - navigation [ref=f18e451]:
+    - list [ref=f18e452]:
+      - listitem [ref=f18e453]:
+        - link "Home" [ref=f18e454] [cursor=pointer]:
+          - /url: /home
+      - listitem [ref=f18e459]:
+        - link "Deals" [ref=f18e460] [cursor=pointer]:
+          - /url: /deals
+  - alert [ref=f18e465]

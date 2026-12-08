@@ -1,0 +1,117 @@
+- generic [active] [ref=f19e1]:
+  - banner [ref=f19e51]:
+    - generic [ref=f19e52]:
+      - generic [ref=f19e53]:
+        - img "Velvetbook" [ref=f19e54]
+        - generic [ref=f19e55]:
+          - heading "VELVETBOOK" [level=1] [ref=f19e56]
+          - generic [ref=f19e64]:
+            - generic [ref=f19e65]: Beauty
+            - generic [ref=f19e66]: •
+            - generic [ref=f19e67]: Wellness
+            - generic [ref=f19e68]: •
+            - generic [ref=f19e69]: Yours
+      - generic [ref=f19e70]:
+        - button "Notifications" [ref=f19e72] [cursor=pointer]:
+          - generic [ref=f19e76]: "2"
+        - button [ref=f19e78]:
+          - img "Profile" [ref=f19e80]
+  - main [ref=f19e83]:
+    - generic [ref=f19e84]:
+      - generic [ref=f19e85]:
+        - button "Go back" [ref=f19e87]
+        - generic [ref=f19e90]:
+          - generic [ref=f19e91]:
+            - img "Georgina Kate" [ref=f19e94]
+            - generic [ref=f19e98]:
+              - heading "Georgina Kate" [level=1] [ref=f19e100]
+              - paragraph [ref=f19e104]: Certified Hairdresser
+              - generic [ref=f19e105]:
+                - generic [ref=f19e106]: 4.8 (119 Reviews)
+                - generic [ref=f19e111]: 10 Years Exp
+          - generic [ref=f19e116]:
+            - link "Book Now" [ref=f19e117] [cursor=pointer]:
+              - /url: /booking
+            - link "Message" [ref=f19e120] [cursor=pointer]:
+              - /url: /specificexpertmessage/e1
+        - article [ref=f19e123]:
+          - generic [ref=f19e124]:
+            - generic [ref=f19e125]:
+              - img "Suraj" [ref=f19e128]
+              - generic [ref=f19e130]:
+                - paragraph [ref=f19e131]: Hi Suraj
+                - paragraph [ref=f19e132]: Online
+            - button "Change Expert" [ref=f19e133]
+          - generic [ref=f19e137]:
+            - generic [ref=f19e138]: Today
+            - generic [ref=f19e142]:
+              - generic [ref=f19e143]:
+                - img "User" [ref=f19e145]
+                - generic [ref=f19e146]:
+                  - paragraph [ref=f19e147]: Hello! Can I get service?
+                  - paragraph [ref=f19e148]: 7 mins
+              - generic [ref=f19e151]:
+                - paragraph [ref=f19e152]: Manicure, Haircut & Shaving
+                - paragraph [ref=f19e153]: 5 mins
+              - generic [ref=f19e155]:
+                - paragraph [ref=f19e156]: Sure. What are you after?
+                - generic [ref=f19e157]: 5 mins
+              - generic [ref=f19e163]:
+                - generic [ref=f19e164]:
+                  - paragraph [ref=f19e165]: OK! I will add services & book you now :)
+                  - generic [ref=f19e166]: 2 mins
+                - img "Georgina Kate" [ref=f19e172]
+          - generic [ref=f19e173]:
+            - textbox "Type your message..." [ref=f19e174]
+            - button "Send" [ref=f19e175]
+            - button "Attach image" [ref=f19e176]
+            - button "Attach video" [ref=f19e181]
+            - button "Voice message" [ref=f19e185]
+        - generic [ref=f19e189]:
+          - heading "Menu" [level=2] [ref=f19e190]
+          - generic [ref=f19e191]:
+            - generic [ref=f19e193]:
+              - img "Deep Tissue" [ref=f19e195]
+              - generic [ref=f19e196]:
+                - paragraph [ref=f19e197]: Deep Tissue
+                - paragraph [ref=f19e198]: $200
+              - button [ref=f19e199]
+            - generic [ref=f19e202]:
+              - img "Simple" [ref=f19e204]
+              - generic [ref=f19e205]:
+                - paragraph [ref=f19e206]: Simple
+                - paragraph [ref=f19e207]: $80
+              - button [ref=f19e208]
+            - generic [ref=f19e211]:
+              - img "Eastern Matek" [ref=f19e213]
+              - generic [ref=f19e214]:
+                - paragraph [ref=f19e215]: Eastern Matek
+                - paragraph [ref=f19e216]: $170
+              - button [ref=f19e217]
+            - generic [ref=f19e220]:
+              - img "Oil Massage" [ref=f19e222]
+              - generic [ref=f19e223]:
+                - paragraph [ref=f19e224]: Oil Massage
+                - paragraph [ref=f19e225]: $80
+              - button [ref=f19e226]
+            - generic [ref=f19e229]:
+              - img "Tight Hugs" [ref=f19e231]
+              - generic [ref=f19e232]:
+                - paragraph [ref=f19e233]: Tight Hugs
+                - paragraph [ref=f19e234]: $90
+              - button [ref=f19e235]
+            - button [ref=f19e237]:
+              - paragraph [ref=f19e244]: More
+      - generic [ref=f19e246]:
+        - link "Book & Pay" [ref=f19e247] [cursor=pointer]:
+          - /url: /booking
+        - generic [ref=f19e251]: $147 USD
+  - navigation [ref=f19e252]:
+    - list [ref=f19e253]:
+      - listitem [ref=f19e254]:
+        - link "Home" [ref=f19e255] [cursor=pointer]:
+          - /url: /home
+      - listitem [ref=f19e260]:
+        - link "Deals" [ref=f19e261] [cursor=pointer]:
+          - /url: /deals
+  - alert [ref=f19e266]

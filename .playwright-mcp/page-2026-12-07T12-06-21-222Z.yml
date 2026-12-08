@@ -1,0 +1,117 @@
+- generic [active] [ref=f15e1]:
+  - banner [ref=f15e51]:
+    - generic [ref=f15e52]:
+      - generic [ref=f15e53]:
+        - img "Velvetbook" [ref=f15e54]
+        - generic [ref=f15e55]:
+          - heading "VELVETBOOK" [level=1] [ref=f15e56]
+          - generic [ref=f15e64]:
+            - generic [ref=f15e65]: Beauty
+            - generic [ref=f15e66]: •
+            - generic [ref=f15e67]: Wellness
+            - generic [ref=f15e68]: •
+            - generic [ref=f15e69]: Yours
+      - generic [ref=f15e70]:
+        - button "Notifications" [ref=f15e72] [cursor=pointer]:
+          - generic [ref=f15e76]: "2"
+        - button [ref=f15e78]:
+          - img "Profile" [ref=f15e80]
+  - main [ref=f15e83]:
+    - generic [ref=f15e84]:
+      - generic [ref=f15e85]:
+        - generic [ref=f15e87]:
+          - img "Lomi Massage" [ref=f15e88]
+          - generic [ref=f15e90]: 9AM - 6PM
+          - generic [ref=f15e92]:
+            - paragraph [ref=f15e93]: Lomi Massage
+            - paragraph [ref=f15e94]: Open Now
+        - generic [ref=f15e95]:
+          - img "Manicure" [ref=f15e97]
+          - generic [ref=f15e98]:
+            - heading "Manicure" [level=1] [ref=f15e99]
+            - generic [ref=f15e100]: 4.8 (119 Reviews)
+            - generic [ref=f15e104]: "Duration: 45 mins"
+            - paragraph [ref=f15e109]: A professional manicure to keep your nails healthy, elegant, and perfectly polished with premium care.
+            - generic [ref=f15e110]:
+              - generic [ref=f15e111]: $80
+              - button "View More" [ref=f15e112]
+        - generic [ref=f15e116]:
+          - heading "Select Experts" [level=2] [ref=f15e118]
+          - generic [ref=f15e120]:
+            - button "Georgina Kate Georgina Kate Certified Nail Artist 4.9 (89) 10 Years Exp Selected" [ref=f15e121] [cursor=pointer]:
+              - img "Georgina Kate" [ref=f15e124]
+              - generic [ref=f15e128]:
+                - paragraph [ref=f15e129]: Georgina Kate
+                - paragraph [ref=f15e130]: Certified Nail Artist
+                - generic [ref=f15e131]: 4.9 (89)
+                - paragraph [ref=f15e135]: 10 Years Exp
+                - button "Selected" [ref=f15e137]
+            - button "Sophia Brown Sophia Brown Senior Nail Technician 4.8 (112) 7 Years Exp Select" [ref=f15e138] [cursor=pointer]:
+              - img "Sophia Brown" [ref=f15e141]
+              - generic [ref=f15e142]:
+                - paragraph [ref=f15e143]: Sophia Brown
+                - paragraph [ref=f15e144]: Senior Nail Technician
+                - generic [ref=f15e145]: 4.8 (112)
+                - paragraph [ref=f15e149]: 7 Years Exp
+                - button "Select" [ref=f15e151]
+            - button "Olivia Martinez Olivia Martinez Expert Manicurist 4.9 (76) 5 Years Exp Select" [ref=f15e152] [cursor=pointer]:
+              - img "Olivia Martinez" [ref=f15e155]
+              - generic [ref=f15e156]:
+                - paragraph [ref=f15e157]: Olivia Martinez
+                - paragraph [ref=f15e158]: Expert Manicurist
+                - generic [ref=f15e159]: 4.9 (76)
+                - paragraph [ref=f15e163]: 5 Years Exp
+                - button "Select" [ref=f15e165]
+            - button "Georgina Kate More Georgina Kate More Certified Hairdresser 4.9 (89) 10 Years Exp Select" [ref=f15e166] [cursor=pointer]:
+              - img "Georgina Kate More" [ref=f15e169]
+              - generic [ref=f15e170]:
+                - paragraph [ref=f15e171]: Georgina Kate More
+                - paragraph [ref=f15e172]: Certified Hairdresser
+                - generic [ref=f15e173]: 4.9 (89)
+                - paragraph [ref=f15e177]: 10 Years Exp
+                - button "Select" [ref=f15e179]
+        - button "See More Experts" [ref=f15e180]
+      - generic [ref=f15e188]:
+        - link "Book Now" [ref=f15e189] [cursor=pointer]:
+          - /url: /booking
+        - button "$80" [ref=f15e193]
+      - generic [ref=f15e195]:
+        - heading "Suggested Services" [level=2] [ref=f15e197]
+        - generic [ref=f15e199]:
+          - link "Haircut & Style Haircut & Style $60 45 mins" [ref=f15e200] [cursor=pointer]:
+            - /url: /specificservice/s1
+            - img "Haircut & Style" [ref=f15e202]
+            - generic [ref=f15e203]:
+              - paragraph [ref=f15e204]: Haircut & Style
+              - paragraph [ref=f15e205]: $60
+              - generic [ref=f15e206]: 45 mins
+          - link "Facial Facial $80 60 mins" [ref=f15e211] [cursor=pointer]:
+            - /url: /specificservice/s3
+            - img "Facial" [ref=f15e213]
+            - generic [ref=f15e214]:
+              - paragraph [ref=f15e215]: Facial
+              - paragraph [ref=f15e216]: $80
+              - generic [ref=f15e217]: 60 mins
+          - link "Swedish Massage Swedish Massage $99 60 min" [ref=f15e222] [cursor=pointer]:
+            - /url: /specificservice/s4
+            - img "Swedish Massage" [ref=f15e224]
+            - generic [ref=f15e225]:
+              - paragraph [ref=f15e226]: Swedish Massage
+              - paragraph [ref=f15e227]: $99
+              - generic [ref=f15e228]: 60 min
+          - link "Hot Stone Massage Hot Stone Massage $129 90 min" [ref=f15e233] [cursor=pointer]:
+            - /url: /specificservice/s5
+            - img "Hot Stone Massage" [ref=f15e235]
+            - generic [ref=f15e236]:
+              - paragraph [ref=f15e237]: Hot Stone Massage
+              - paragraph [ref=f15e238]: $129
+              - generic [ref=f15e239]: 90 min
+  - navigation [ref=f15e244]:
+    - list [ref=f15e245]:
+      - listitem [ref=f15e246]:
+        - link "Home" [ref=f15e247] [cursor=pointer]:
+          - /url: /home
+      - listitem [ref=f15e252]:
+        - link "Deals" [ref=f15e253] [cursor=pointer]:
+          - /url: /deals
+  - alert [ref=f15e258]

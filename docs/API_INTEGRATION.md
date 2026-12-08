@@ -1,0 +1,3 @@
+# API integration
+
+`DioClient` accepts environment configuration and provides a generic request method with method, data, query and cancellation support, timeouts and error mapping. The default base URL is empty; no endpoints, token injection or API calls are configured. Debug logging reports only error type, never URL, headers or body. Before production integration, configure an approved URL and API contract, add a secure token provider and request/response interceptors, test cancellation and error handling, and replace mock repositories through their interfaces. No production security or network behavior is claimed by this scaffold.

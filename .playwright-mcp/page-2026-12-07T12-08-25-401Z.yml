@@ -1,0 +1,185 @@
+- generic [ref=f20e1]:
+  - banner [ref=f20e51]:
+    - generic [ref=f20e52]:
+      - generic [ref=f20e53]:
+        - img "Velvetbook" [ref=f20e54]
+        - generic [ref=f20e55]:
+          - heading "VELVETBOOK" [level=1] [ref=f20e56]
+          - generic [ref=f20e64]:
+            - generic [ref=f20e65]: Beauty
+            - generic [ref=f20e66]: •
+            - generic [ref=f20e67]: Wellness
+            - generic [ref=f20e68]: •
+            - generic [ref=f20e69]: Yours
+      - generic [ref=f20e70]:
+        - button "Notifications" [ref=f20e72] [cursor=pointer]:
+          - generic [ref=f20e76]: "2"
+        - button [ref=f20e78]:
+          - img "Profile" [ref=f20e80]
+  - main [ref=f20e83]:
+    - generic [ref=f20e85]:
+      - generic [ref=f20e89]:
+        - generic [ref=f20e90]:
+          - generic [ref=f20e91]: "1"
+          - generic [ref=f20e92]: Service
+        - generic [ref=f20e93]:
+          - generic [ref=f20e94]: "2"
+          - generic [ref=f20e95]: Staff
+        - generic [ref=f20e96]:
+          - generic [ref=f20e97]: "3"
+          - generic [ref=f20e98]: Date & Time
+        - generic [ref=f20e99]:
+          - generic [ref=f20e100]: "4"
+          - generic [ref=f20e101]: Payment
+      - generic [ref=f20e102]:
+        - generic [ref=f20e105]:
+          - img "Lomi Massage" [ref=f20e108]
+          - generic [ref=f20e109]:
+            - heading "Lomi Massage" [level=2] [ref=f20e111]
+            - paragraph [ref=f20e115]: Swedish Massage
+            - paragraph [ref=f20e116]:
+              - generic [ref=f20e120]: Ascot Vale, Melbourne
+          - generic [ref=f20e121]:
+            - button "Flexible Booking" [ref=f20e122]
+            - button "Secure & Private" [ref=f20e126]
+        - generic [ref=f20e131]:
+          - generic [ref=f20e132]:
+            - generic [ref=f20e138]:
+              - paragraph [ref=f20e139]: Your Cart
+              - paragraph [ref=f20e140]: 1 service added
+            - paragraph [ref=f20e349]: $99
+          - generic [ref=f20e350]:
+            - tablist "Selected services" [ref=f20e352]:
+              - tab "Service - 1" [selected] [ref=f20e353]
+            - article [ref=f20e358] [cursor=pointer]:
+              - generic [ref=f20e359]:
+                - img "Swedish Massage" [ref=f20e360]
+                - button "Remove Swedish Massage" [ref=f20e361]
+              - generic [ref=f20e365]:
+                - paragraph [ref=f20e366]: Swedish Massage
+                - generic [ref=f20e367]: 60 min
+                - paragraph [ref=f20e372]: $99
+                - paragraph [ref=f20e373]: Staff
+                - paragraph [ref=f20e374]: Date & time
+        - 'button "Next: Select Staff" [ref=f20e142]'
+        - heading "Add Services" [level=2] [ref=f20e145]
+        - generic [ref=f20e146]:
+          - complementary [ref=f20e147]:
+            - navigation [ref=f20e148]:
+              - button "Massage Therapy 1 selected" [ref=f20e375]:
+                - generic "Massage Therapy" [ref=f20e151]
+                - generic "1 selected" [ref=f20e376]: "1"
+              - button "Nail Care" [ref=f20e152]
+              - button "Facials & Skincare" [ref=f20e155]
+              - button "Hair Services" [ref=f20e158]
+              - button "Makeup & Brows" [ref=f20e161]
+              - button "Waxing & Body Care" [ref=f20e164]
+              - button "Pamper Packages" [ref=f20e167]
+              - button "Wellness" [ref=f20e170]
+              - button "Add-ons" [ref=f20e173]
+          - generic [ref=f20e178]:
+            - generic [ref=f20e179]:
+              - generic [ref=f20e180]:
+                - heading "Select Services" [level=3] [ref=f20e181]
+                - paragraph [ref=f20e182]: Massage Therapy · 9 available
+              - button "View All" [ref=f20e183]
+            - generic [ref=f20e187]:
+              - article [ref=f20e188]:
+                - button "View images for Swedish Massage" [ref=f20e189]:
+                  - img "Swedish Massage" [ref=f20e190]
+                - generic [ref=f20e191]:
+                  - heading [level=3] [ref=f20e192]:
+                    - button "Swedish Massage" [ref=f20e193]
+                  - paragraph [ref=f20e194]: $99
+                  - generic [ref=f20e195]:
+                    - generic [ref=f20e196]: 60 min
+                    - button "Deselect Swedish Massage" [active] [ref=f20e377]
+              - article [ref=f20e203]:
+                - button "View images for Deep Tissue Massage" [ref=f20e204]:
+                  - img "Deep Tissue Massage" [ref=f20e205]
+                - generic [ref=f20e206]:
+                  - heading [level=3] [ref=f20e207]:
+                    - button "Deep Tissue Massage" [ref=f20e208]
+                  - paragraph [ref=f20e209]: $119
+                  - generic [ref=f20e210]:
+                    - generic [ref=f20e211]: 75 min
+                    - button "Select Deep Tissue Massage" [ref=f20e216]
+              - article [ref=f20e218]:
+                - button "View images for Hot Stone Massage" [ref=f20e219]:
+                  - img "Hot Stone Massage" [ref=f20e220]
+                - generic [ref=f20e221]:
+                  - heading [level=3] [ref=f20e222]:
+                    - button "Hot Stone Massage" [ref=f20e223]
+                  - paragraph [ref=f20e224]: $129
+                  - generic [ref=f20e225]:
+                    - generic [ref=f20e226]: 90 min
+                    - button "Select Hot Stone Massage" [ref=f20e231]
+              - article [ref=f20e233]:
+                - button "View images for Prenatal Massage" [ref=f20e234]:
+                  - img "Prenatal Massage" [ref=f20e235]
+                - generic [ref=f20e236]:
+                  - heading [level=3] [ref=f20e237]:
+                    - button "Prenatal Massage" [ref=f20e238]
+                  - paragraph [ref=f20e239]: $109
+                  - generic [ref=f20e240]:
+                    - generic [ref=f20e241]: 60 min
+                    - button "Select Prenatal Massage" [ref=f20e246]
+              - article [ref=f20e248]:
+                - button "View images for Aromatherapy Massage" [ref=f20e249]:
+                  - img "Aromatherapy Massage" [ref=f20e250]
+                - generic [ref=f20e251]:
+                  - heading [level=3] [ref=f20e252]:
+                    - button "Aromatherapy Massage" [ref=f20e253]
+                  - paragraph [ref=f20e254]: $99
+                  - generic [ref=f20e255]:
+                    - generic [ref=f20e256]: 60 min
+                    - button "Select Aromatherapy Massage" [ref=f20e261]
+              - article [ref=f20e263]:
+                - button "View images for Couples Massage" [ref=f20e264]:
+                  - img "Couples Massage" [ref=f20e265]
+                - generic [ref=f20e266]:
+                  - heading [level=3] [ref=f20e267]:
+                    - button "Couples Massage" [ref=f20e268]
+                  - paragraph [ref=f20e269]: $189
+                  - generic [ref=f20e270]:
+                    - generic [ref=f20e271]: 90 min
+                    - button "Select Couples Massage" [ref=f20e276]
+              - article [ref=f20e278]:
+                - button "View images for Lymphatic Drainage" [ref=f20e279]:
+                  - img "Lymphatic Drainage" [ref=f20e280]
+                - generic [ref=f20e281]:
+                  - heading [level=3] [ref=f20e282]:
+                    - button "Lymphatic Drainage" [ref=f20e283]
+                  - paragraph [ref=f20e284]: $99
+                  - generic [ref=f20e285]:
+                    - generic [ref=f20e286]: 60 min
+                    - button "Select Lymphatic Drainage" [ref=f20e291]
+              - article [ref=f20e293]:
+                - button "View images for Reflexology" [ref=f20e294]:
+                  - img "Reflexology" [ref=f20e295]
+                - generic [ref=f20e296]:
+                  - heading [level=3] [ref=f20e297]:
+                    - button "Reflexology" [ref=f20e298]
+                  - paragraph [ref=f20e299]: $79
+                  - generic [ref=f20e300]:
+                    - generic [ref=f20e301]: 45 min
+                    - button "Select Reflexology" [ref=f20e306]
+              - article [ref=f20e308]:
+                - button "View images for Indian Head Massage" [ref=f20e309]:
+                  - img "Indian Head Massage" [ref=f20e310]
+                - generic [ref=f20e311]:
+                  - heading [level=3] [ref=f20e312]:
+                    - button "Indian Head Massage" [ref=f20e313]
+                  - paragraph [ref=f20e314]: $69
+                  - generic [ref=f20e315]:
+                    - generic [ref=f20e316]: 30 min
+                    - button "Select Indian Head Massage" [ref=f20e321]
+  - navigation [ref=f20e323]:
+    - list [ref=f20e324]:
+      - listitem [ref=f20e325]:
+        - link "Home" [ref=f20e326] [cursor=pointer]:
+          - /url: /home
+      - listitem [ref=f20e331]:
+        - link "Deals" [ref=f20e332] [cursor=pointer]:
+          - /url: /deals
+  - alert [ref=f20e337]

@@ -1,0 +1,87 @@
+- generic [active] [ref=f13e1]:
+  - generic [ref=f13e7]:
+    - img "VelvetBook" [ref=f13e10]
+    - heading "VELVETBOOK" [level=1] [ref=f13e13]
+    - generic [ref=f13e14]:
+      - generic [ref=f13e15]: Beauty
+      - generic [ref=f13e16]: •
+      - generic [ref=f13e17]: Wellness
+      - generic [ref=f13e18]: •
+      - generic [ref=f13e19]: Yours
+  - banner [ref=f13e23]:
+    - generic [ref=f13e24]:
+      - generic [ref=f13e25]:
+        - img "Velvetbook" [ref=f13e26]
+        - generic [ref=f13e27]:
+          - heading "VELVETBOOK" [level=1] [ref=f13e28]
+          - generic [ref=f13e36]:
+            - generic [ref=f13e37]: Beauty
+            - generic [ref=f13e38]: •
+            - generic [ref=f13e39]: Wellness
+            - generic [ref=f13e40]: •
+            - generic [ref=f13e41]: Yours
+      - generic [ref=f13e42]:
+        - button "Notifications" [ref=f13e44] [cursor=pointer]:
+          - generic [ref=f13e48]: "2"
+        - button [ref=f13e50]:
+          - img "Profile" [ref=f13e52]
+  - main [ref=f13e55]:
+    - generic [ref=f13e56]:
+      - generic [ref=f13e57]:
+        - button "Service" [ref=f13e58]
+        - button "Receipt" [ref=f13e60]
+        - button "History" [ref=f13e61]
+      - generic [ref=f13e62]:
+        - button "Ongoing" [ref=f13e64]
+        - article [ref=f13e66]:
+          - generic [ref=f13e68]:
+            - img "Lomi Massage, Melbourne" [ref=f13e71]
+            - generic [ref=f13e72]:
+              - heading "Lomi Massage, Melbourne" [level=2] [ref=f13e74]
+              - paragraph [ref=f13e78]: Swedish Massage • Deep Tissue Massage • Hot Stone Massage
+              - paragraph [ref=f13e79]:
+                - generic [ref=f13e83]: 12 Ascot Vale Rd, Ascot Vale VIC 3032, Melbourne
+            - button "Get directions" [ref=f13e84]
+          - generic [ref=f13e87]:
+            - generic [ref=f13e88]:
+              - button "Scroll service tabs left" [ref=f13e89]
+              - button "Scroll service tabs right" [ref=f13e92]
+              - tablist "Store services" [ref=f13e95]:
+                - tab "Service - 1" [selected] [ref=f13e96]
+                - tab "Service - 2" [ref=f13e97]
+                - tab "Service - 3" [ref=f13e98]
+                - tab "Service - 4" [ref=f13e99]
+                - tab "Service - 5" [ref=f13e100]
+            - generic [ref=f13e101]:
+              - generic [ref=f13e102]:
+                - img "Swedish Massage" [ref=f13e104]
+                - generic [ref=f13e105]:
+                  - paragraph [ref=f13e106]: Swedish Massage
+                  - generic [ref=f13e107]:
+                    - generic [ref=f13e108]: 60 min
+                    - generic [ref=f13e112]: $88
+                  - generic [ref=f13e113]: Service
+              - generic [ref=f13e114]:
+                - img "Sony" [ref=f13e116]
+                - generic [ref=f13e117]:
+                  - paragraph [ref=f13e118]: Sony
+                  - generic [ref=f13e119]: "4.5"
+                  - generic [ref=f13e123]: Staff
+              - generic [ref=f13e124]:
+                - paragraph [ref=f13e126]: May 2026
+                - generic [ref=f13e127]:
+                  - generic [ref=f13e128]: May 22
+                  - generic [ref=f13e129]: 11:00 AM
+                - generic [ref=f13e133]: Friday
+            - generic [ref=f13e134]:
+              - button "Cancel" [ref=f13e135]
+              - button "Change" [ref=f13e136]
+              - button "Reschedule" [ref=f13e139]
+  - navigation [ref=f13e143]:
+    - list [ref=f13e144]:
+      - listitem [ref=f13e145]:
+        - link "Home" [ref=f13e146] [cursor=pointer]:
+          - /url: /home
+      - listitem [ref=f13e151]:
+        - link "Deals" [ref=f13e152] [cursor=pointer]:
+          - /url: /deals

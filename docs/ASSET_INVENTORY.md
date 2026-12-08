@@ -1,0 +1,3 @@
+# Asset inventory — preliminary
+
+Rendered image URLs include site-hosted `/vb-logo.png`, `/profile.jpeg`, `/massage.webp`, `/spa-header.png`, `/body%20spa%20bg.jpg`, `/salon%20bg.jpg` and `/barber.jpg`, often served through Next image optimization. The site also displays images from `images.unsplash.com` via the optimizer. Some image sources were empty at inspection time. The brand and hero use Cormorant Garamond according to computed CSS; body text uses a system sans-serif stack. Icon sources, actual font files, licensing and a complete asset catalog remain unverified. No assets have been copied for app use.

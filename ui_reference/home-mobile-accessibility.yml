@@ -1,0 +1,50 @@
+- generic [active] [ref=e1] [box=0,0,390,1635]:
+  - banner [ref=e51] [box=0,0,390,72]:
+    - generic [ref=e52] [box=8,16,374,56]:
+      - generic [ref=e53] [box=8,16,210,56]:
+        - img "Velvetbook" [ref=e54] [box=8,16,56,56]
+        - generic [ref=e55] [box=64,24,154,40]
+      - generic [ref=e91] [box=278,25,104,38]:
+        - button "Notifications" [ref=e97] [cursor=pointer] [box=278,25,38,38]
+        - button "Profile" [ref=e103] [box=324,25,58,38]
+  - main [ref=e108] [box=0,84,390,1551]:
+    - generic [ref=e2768] [box=8,84,374,48]:
+      - textbox "Search services, salons, spas..." [ref=e2773] [box=53,99,174,18]
+      - button "Enable location" [ref=e2775] [box=228,100,108,17]
+      - button "Open filters" [ref=e2781] [box=337,92,32,32]
+    - generic [ref=e225] [box=8,144,374,1399]:
+      - generic [ref=e226] [box=8,144,374,349]:
+        - generic [ref=e228] [box=8,144,374,73]
+        - generic [ref=e291] [box=8,217,374,276]
+      - generic [ref=e365] [box=8,505,374,319]:
+        - generic [ref=e366] [box=8,505,374,18]
+        - generic [ref=e375] [box=8,543,374,281]
+      - generic [ref=e847] [box=8,835,374,348]:
+        - generic [ref=e3046] [box=8,835,374,39]
+        - generic [ref=e865] [box=8,890,374,281]
+      - generic [ref=e1713] [box=8,1195,374,348]:
+        - generic [ref=e3442] [box=8,1195,374,39]
+        - generic [ref=e1731] [box=8,1250,374,281]
+    - button "Close filters" [ref=e3921] [box=0,0,390,832]
+    - dialog "Deal filters" [ref=e3922] [box=0,0,200,844]:
+      - generic [ref=e3923] [box=0,0,199,65]:
+        - heading "Filters" [level=2] [ref=e3924] [box=16,17,50,30]
+        - button "Close filters" [ref=e3925] [box=151,16,32,32]
+      - generic [ref=e3929] [box=0,65,199,663]:
+        - button "Suburbs All Suburbs" [ref=e3931] [box=16,81,167,40]
+        - button "Languages All Languages" [ref=e3942] [box=16,133,167,40]
+        - button "Price Any Price" [ref=e3953] [box=16,185,167,40]
+        - button "Nationalities All Nationalities" [ref=e3963] [box=16,237,167,40]
+        - button "Sort by Most Popular" [ref=e3974] [box=16,289,167,40]
+      - generic [ref=e3984] [box=0,728,199,117]:
+        - button "Reset Filters" [ref=e3985] [box=16,744,167,38]
+        - button "Apply" [ref=e3986] [box=16,790,167,38]
+  - navigation [ref=e3987] [box=8,768,374,60]:
+    - list [ref=e3988] [box=25,780,341,35]:
+      - listitem [ref=e3989] [box=97,780,27,35]:
+        - link "Home" [ref=e3990] [cursor=pointer] [box=97,780,27,35]:
+          - /url: /home
+      - listitem [ref=e3995] [box=269,780,24,35]:
+        - link "Deals" [ref=e3996] [cursor=pointer] [box=269,780,24,35]:
+          - /url: /deals
+  - alert [ref=e2767] [box=-1,1634,1,1]

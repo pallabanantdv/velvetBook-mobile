@@ -1,0 +1,145 @@
+- generic [active] [ref=f12e1]:
+  - generic [ref=f12e35]:
+    - img "VelvetBook" [ref=f12e38]
+    - heading "VELVETBOOK" [level=1] [ref=f12e41]
+    - generic [ref=f12e42]:
+      - generic [ref=f12e43]: Beauty
+      - generic [ref=f12e44]: •
+      - generic [ref=f12e45]: Wellness
+      - generic [ref=f12e46]: •
+      - generic [ref=f12e47]: Yours
+  - banner [ref=f12e51]:
+    - generic [ref=f12e52]:
+      - generic [ref=f12e53]:
+        - img "Velvetbook" [ref=f12e54]
+        - generic [ref=f12e55]:
+          - heading "VELVETBOOK" [level=1] [ref=f12e56]
+          - generic [ref=f12e64]:
+            - generic [ref=f12e65]: Beauty
+            - generic [ref=f12e66]: •
+            - generic [ref=f12e67]: Wellness
+            - generic [ref=f12e68]: •
+            - generic [ref=f12e69]: Yours
+      - generic [ref=f12e70]:
+        - button "Notifications" [ref=f12e72] [cursor=pointer]:
+          - generic [ref=f12e76]: "2"
+        - button [ref=f12e78]:
+          - img "Profile" [ref=f12e80]
+  - main [ref=f12e83]:
+    - generic [ref=f12e85]:
+      - generic [ref=f12e87]:
+        - textbox "Search services, salons, spas, experts..." [ref=f12e92]
+        - button "Enable location" [ref=f12e94]
+        - button "Open filters" [ref=f12e100]
+      - generic [ref=f12e103]:
+        - button "Suburbs All Suburbs" [ref=f12e105]:
+          - generic [ref=f12e110]:
+            - generic [ref=f12e111]: Suburbs
+            - generic [ref=f12e112]: All Suburbs
+        - button "Languages All" [ref=f12e116]:
+          - generic [ref=f12e121]:
+            - generic [ref=f12e122]: Languages
+            - generic [ref=f12e123]: All
+        - button "Price Any Price" [ref=f12e127]:
+          - generic [ref=f12e132]:
+            - generic [ref=f12e133]: Price
+            - generic [ref=f12e134]: Any Price
+        - button "Nationalities All" [ref=f12e138]:
+          - generic [ref=f12e144]:
+            - generic [ref=f12e145]: Nationalities
+            - generic [ref=f12e146]: All
+      - generic [ref=f12e149]:
+        - generic [ref=f12e151]:
+          - button "STORE" [ref=f12e152]
+          - button "MESSAGES 4" [ref=f12e159]:
+            - generic [ref=f12e162]: MESSAGES
+            - generic [ref=f12e163]: "4"
+        - generic [ref=f12e164]:
+          - generic [ref=f12e165]:
+            - link "Barber" [ref=f12e166] [cursor=pointer]:
+              - /url: /service-category/barber
+            - link "Salon" [ref=f12e176] [cursor=pointer]:
+              - /url: /service-category/salon
+            - link "Spa" [ref=f12e182] [cursor=pointer]:
+              - /url: /service-category/spa
+            - link "Massage" [ref=f12e190] [cursor=pointer]:
+              - /url: /service-category/massage
+            - link "Tattoo" [ref=f12e198] [cursor=pointer]:
+              - /url: /service-category/tattoo
+            - link "Nails" [ref=f12e206] [cursor=pointer]:
+              - /url: /service-category/nails
+            - link "More" [ref=f12e215] [cursor=pointer]:
+              - /url: /service-category/more
+          - generic [ref=f12e223]:
+            - heading "Barber Shops Near You" [level=1] [ref=f12e224]
+            - button "See All" [ref=f12e225]
+          - generic [ref=f12e229]:
+            - article [ref=f12e230]:
+              - generic [ref=f12e231]:
+                - img "Groom & Glow Barbers" [ref=f12e233]
+                - generic [ref=f12e234]:
+                  - generic [ref=f12e235]:
+                    - heading "Groom & Glow Barbers" [level=3] [ref=f12e237]
+                    - paragraph [ref=f12e241]: Haircut • Beard • Styling
+                    - generic [ref=f12e242]: 123 Collins St, Melbourne VIC 3000
+                    - generic [ref=f12e247]:
+                      - generic [ref=f12e248]: 4.8 (324 Reviews)
+                      - generic [ref=f12e251]: "|"
+                      - generic [ref=f12e252]: Open
+                      - generic [ref=f12e253]: "|"
+                      - generic [ref=f12e254]: Closes 9 PM
+                  - button "BOOK ON MESSAGE" [ref=f12e255]
+            - article [ref=f12e256]:
+              - generic [ref=f12e257]:
+                - img "The Fade Studio" [ref=f12e259]
+                - generic [ref=f12e260]:
+                  - generic [ref=f12e261]:
+                    - heading "The Fade Studio" [level=3] [ref=f12e263]
+                    - paragraph [ref=f12e267]: Haircut • Fade • Beard • Shave
+                    - generic [ref=f12e268]: 45 Bourke St, Melbourne VIC 3000
+                    - generic [ref=f12e273]:
+                      - generic [ref=f12e274]: 4.7 (215 Reviews)
+                      - generic [ref=f12e277]: "|"
+                      - generic [ref=f12e278]: Open
+                      - generic [ref=f12e279]: "|"
+                      - generic [ref=f12e280]: Closes 8 PM
+                  - button "BOOK ON MESSAGE" [ref=f12e281]
+            - article [ref=f12e282]:
+              - generic [ref=f12e283]:
+                - img "Kingsman Barbershop" [ref=f12e285]
+                - generic [ref=f12e286]:
+                  - generic [ref=f12e287]:
+                    - heading "Kingsman Barbershop" [level=3] [ref=f12e289]
+                    - paragraph [ref=f12e293]: Haircut • Beard • Styling
+                    - generic [ref=f12e294]: 78 Chapel St, Windsor VIC 3181
+                    - generic [ref=f12e299]:
+                      - generic [ref=f12e300]: 4.6 (189 Reviews)
+                      - generic [ref=f12e303]: "|"
+                      - generic [ref=f12e304]: Open
+                      - generic [ref=f12e305]: "|"
+                      - generic [ref=f12e306]: Closes 9 PM
+                  - button "BOOK ON MESSAGE" [ref=f12e307]
+            - article [ref=f12e308]:
+              - generic [ref=f12e309]:
+                - img "Urban Edge Barbers" [ref=f12e311]
+                - generic [ref=f12e312]:
+                  - generic [ref=f12e313]:
+                    - heading "Urban Edge Barbers" [level=3] [ref=f12e315]
+                    - paragraph [ref=f12e319]: Haircut • Fade • Styling
+                    - generic [ref=f12e320]: 91 Smith St, Fitzroy VIC 3065
+                    - generic [ref=f12e325]:
+                      - generic [ref=f12e326]: 4.5 (143 Reviews)
+                      - generic [ref=f12e329]: "|"
+                      - generic [ref=f12e330]: Open
+                      - generic [ref=f12e331]: "|"
+                      - generic [ref=f12e332]: Closes 8 PM
+                  - button "BOOK ON MESSAGE" [ref=f12e333]
+  - navigation [ref=f12e334]:
+    - list [ref=f12e335]:
+      - listitem [ref=f12e336]:
+        - link "Home" [ref=f12e337] [cursor=pointer]:
+          - /url: /home
+      - listitem [ref=f12e342]:
+        - link "Deals" [ref=f12e343] [cursor=pointer]:
+          - /url: /deals
+  - alert [ref=f12e348]

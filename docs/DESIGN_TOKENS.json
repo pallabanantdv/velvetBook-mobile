@@ -1,0 +1,24 @@
+{
+  "source": "https://velveltbook-frontend-ui.vercel.app/home",
+  "observed_at": "2026-12-07",
+  "units": "CSS pixels unless otherwise specified",
+  "evidence": "computed CSS or resolved root custom property; values are observed, not a complete semantic palette",
+  "colors": {
+    "accent_primary": "#3d1c4d", "accent_secondary": "#4a2559", "accent_glow": "#523062",
+    "brand_heading": "#58086a", "background_primary": "#fdfbf7", "background_secondary": "#fdfbf7",
+    "card": "#ffffff", "card_hover": "#f9f6f1", "text_primary": "#3d1c4d",
+    "text_secondary": "#6b5d72", "text_muted": "#9a8fa3", "border": "#c19a6b52",
+    "category_active_border": "#c19a6b", "category_hover_border": "#c19a6b73", "search_border": "#c19a6b59"
+  },
+  "typography": {
+    "body": {"family": "ui-sans-serif, system-ui, sans-serif", "size": 16, "line_height": 24, "weight": 400},
+    "wordmark_desktop": {"family": "Cormorant Garamond", "size": 24, "line_height": 24, "weight": 600, "letter_spacing": 4},
+    "hero_desktop": {"family": "Cormorant Garamond", "size": 64, "line_height": 58, "weight": 600},
+    "hero_360_to_768": {"size": 24, "line_height": 24},
+    "search": {"size": 12, "line_height": 18, "weight": 400}
+  },
+  "shadows": {"card": "0 4px 24px #3d1c4d12", "search": "inset 0 1px 0 #fffc, 0 4px 16px #3d1c4d0f", "category_active": "0 0 0 2px #c19a6b59, 0 4px 16px #3d1c4d1f"},
+  "layout": {"desktop_header_height_1440": 80, "desktop_header_padding": "12px 20px", "desktop_header_gap": 28, "desktop_nav_gap": 32, "mobile_header_height": 72, "mobile_header_padding": "16px 8px 0px"},
+  "motion": {"location_opacity": "0.15s cubic-bezier(0.4, 0, 0.2, 1)"},
+  "unverified": ["semantic success, warning and error colors", "gradient stops", "exact breakpoints", "component radii", "focus and disabled states", "full animation behavior"]
+}

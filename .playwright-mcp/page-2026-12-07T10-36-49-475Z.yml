@@ -1,0 +1,320 @@
+- generic [active] [ref=f5e1]:
+  - generic [ref=f5e7]:
+    - img "VelvetBook" [ref=f5e10]
+    - heading "VELVETBOOK" [level=1] [ref=f5e13]
+    - generic [ref=f5e14]:
+      - generic [ref=f5e15]: Beauty
+      - generic [ref=f5e16]: •
+      - generic [ref=f5e17]: Wellness
+      - generic [ref=f5e18]: •
+      - generic [ref=f5e19]: Yours
+  - banner [ref=f5e23]:
+    - generic [ref=f5e24]:
+      - generic [ref=f5e25]:
+        - img "Velvetbook" [ref=f5e26]
+        - generic [ref=f5e27]:
+          - heading "VELVETBOOK" [level=1] [ref=f5e28]
+          - generic [ref=f5e36]:
+            - generic [ref=f5e37]: Beauty
+            - generic [ref=f5e38]: •
+            - generic [ref=f5e39]: Wellness
+            - generic [ref=f5e40]: •
+            - generic [ref=f5e41]: Yours
+      - generic [ref=f5e43]:
+        - textbox "Search services, salons, spas..." [ref=f5e48]
+        - button "Enable location" [ref=f5e50]
+        - button "Open filters" [ref=f5e56]
+      - navigation "Primary navigation" [ref=f5e58]:
+        - link "Home" [ref=f5e59] [cursor=pointer]:
+          - /url: /home
+        - link "Deals" [ref=f5e60] [cursor=pointer]:
+          - /url: /deals
+        - link "Negotiation" [ref=f5e61] [cursor=pointer]:
+          - /url: /service-category/barber
+        - link "My Bookings" [ref=f5e62] [cursor=pointer]:
+          - /url: /mybooking
+      - generic [ref=f5e63]:
+        - button "Notifications" [ref=f5e65] [cursor=pointer]:
+          - generic [ref=f5e69]: "2"
+        - button [ref=f5e71]:
+          - img "Profile" [ref=f5e73]
+  - main [ref=f5e76]:
+    - generic [ref=f5e77]:
+      - main [ref=f5e78]:
+        - generic [ref=f5e80]:
+          - complementary [ref=f5e81]:
+            - generic [ref=f5e82]:
+              - generic [ref=f5e84]:
+                - generic [ref=f5e85]:
+                  - heading "Your Selection" [level=2] [ref=f5e86]
+                  - paragraph [ref=f5e87]: 0 items selected
+                  - tablist "Selection type" [ref=f5e88]:
+                    - tab "Service" [selected] [ref=f5e89]
+                    - tab "Product" [ref=f5e90]
+                - paragraph [ref=f5e93]: No services selected yet.
+                - generic [ref=f5e94]:
+                  - generic [ref=f5e95]:
+                    - paragraph [ref=f5e96]: Total
+                    - paragraph [ref=f5e97]: $0
+                  - button "Next" [ref=f5e98]
+              - generic [ref=f5e101]:
+                - generic [ref=f5e102]:
+                  - heading "Suggestions" [level=2] [ref=f5e103]
+                  - button "Filter suggestions" [ref=f5e104]
+                - generic [ref=f5e108]:
+                  - article [ref=f5e109]:
+                    - link "Thai Luxury Spa Thai Luxury Spa Authentic Thai Wellness 4.7 (94+) 2.1 km away 10AM - 8PM" [ref=f5e110] [cursor=pointer]:
+                      - /url: /specificorganizationbook/thai-luxury-spa
+                      - img "Thai Luxury Spa" [ref=f5e112]
+                      - generic [ref=f5e113]:
+                        - generic [ref=f5e115]:
+                          - heading "Thai Luxury Spa" [level=3] [ref=f5e116]
+                          - paragraph [ref=f5e117]: Authentic Thai Wellness
+                        - generic [ref=f5e118]:
+                          - generic [ref=f5e119]:
+                            - generic [ref=f5e122]: "4.7"
+                            - generic [ref=f5e123]: (94+)
+                          - generic [ref=f5e124]: 2.1 km away
+                          - generic [ref=f5e128]: 10AM - 8PM
+                    - link "Book Now" [ref=f5e129] [cursor=pointer]:
+                      - /url: /specificorganizationbook/thai-luxury-spa
+                  - article [ref=f5e134]:
+                    - link "Fade Station Barbershop Fade Station Barbershop Our studio is better than... 4.7 (98+) 1.5 km away 10AM - 9PM" [ref=f5e135] [cursor=pointer]:
+                      - /url: /specificorganizationbook/thai-luxury-spa
+                      - img "Fade Station Barbershop" [ref=f5e137]
+                      - generic [ref=f5e138]:
+                        - generic [ref=f5e140]:
+                          - heading "Fade Station Barbershop" [level=3] [ref=f5e141]
+                          - paragraph [ref=f5e142]: Our studio is better than...
+                        - generic [ref=f5e143]:
+                          - generic [ref=f5e144]:
+                            - generic [ref=f5e147]: "4.7"
+                            - generic [ref=f5e148]: (98+)
+                          - generic [ref=f5e149]: 1.5 km away
+                          - generic [ref=f5e153]: 10AM - 9PM
+                    - link "Book Now" [ref=f5e154] [cursor=pointer]:
+                      - /url: /specificorganizationbook/thai-luxury-spa
+                  - article [ref=f5e159]:
+                    - link "Piyush Yadav Piyush Yadav Expert Clinical Massage 4.6 (86+) 2.0 km away 9AM - 6PM" [ref=f5e160] [cursor=pointer]:
+                      - /url: /specificorganizationbook/lori-massage-parlour
+                      - img "Piyush Yadav" [ref=f5e162]
+                      - generic [ref=f5e163]:
+                        - generic [ref=f5e165]:
+                          - heading "Piyush Yadav" [level=3] [ref=f5e166]
+                          - paragraph [ref=f5e167]: Expert Clinical Massage
+                        - generic [ref=f5e168]:
+                          - generic [ref=f5e169]:
+                            - generic [ref=f5e172]: "4.6"
+                            - generic [ref=f5e173]: (86+)
+                          - generic [ref=f5e174]: 2.0 km away
+                          - generic [ref=f5e178]: 9AM - 6PM
+                    - link "Book Now" [ref=f5e179] [cursor=pointer]:
+                      - /url: /specificorganizationbook/lori-massage-parlour
+                  - article [ref=f5e184]:
+                    - link "Piyush Yadav Piyush Yadav Expert Clinical Massage 4.6 (86+) 2.0 km away 9AM - 6PM" [ref=f5e185] [cursor=pointer]:
+                      - /url: /specificorganizationbook/lori-massage-parlour
+                      - img "Piyush Yadav" [ref=f5e187]
+                      - generic [ref=f5e188]:
+                        - generic [ref=f5e190]:
+                          - heading "Piyush Yadav" [level=3] [ref=f5e191]
+                          - paragraph [ref=f5e192]: Expert Clinical Massage
+                        - generic [ref=f5e193]:
+                          - generic [ref=f5e194]:
+                            - generic [ref=f5e197]: "4.6"
+                            - generic [ref=f5e198]: (86+)
+                          - generic [ref=f5e199]: 2.0 km away
+                          - generic [ref=f5e203]: 9AM - 6PM
+                    - link "Book Now" [ref=f5e204] [cursor=pointer]:
+                      - /url: /specificorganizationbook/lori-massage-parlour
+                - link "View More>" [ref=f5e210] [cursor=pointer]:
+                  - /url: /
+          - generic [ref=f5e211]:
+            - generic [ref=f5e213]:
+              - generic [ref=f5e214]:
+                - img "Rao-sahab Spa" [ref=f5e215]
+                - button "Timings" [ref=f5e219]
+                - generic [ref=f5e223]:
+                  - button "Send" [ref=f5e224]
+                  - button "Share" [ref=f5e228]
+              - generic [ref=f5e235]:
+                - heading "Rao-sahab Spa" [level=1] [ref=f5e237]
+                - paragraph [ref=f5e238]: Specialized deep tissue and traditional oil therapies for body recovery and relaxation.
+                - paragraph [ref=f5e239]:
+                  - generic [ref=f5e243]: New Delhi, India
+                - generic [ref=f5e244]:
+                  - generic [ref=f5e245]: Online
+                  - button "Watch Video" [ref=f5e247]
+                - generic [ref=f5e251]: 4.8 (120+ reviews)
+            - generic [ref=f5e257]:
+              - heading "Service preview" [level=3] [ref=f5e258]
+              - heading "Select a service from the menu to preview it here." [level=3] [ref=f5e259]
+            - generic [ref=f5e260]:
+              - generic [ref=f5e261]:
+                - heading "Staff" [level=2] [ref=f5e262]
+                - button "View All" [ref=f5e263]
+              - generic [ref=f5e267]:
+                - button "Scroll staff left" [ref=f5e268]
+                - button "Scroll staff right" [ref=f5e271]
+                - generic [ref=f5e274]:
+                  - article [ref=f5e275]:
+                    - generic [ref=f5e282]:
+                      - heading "ANY" [level=3] [ref=f5e283]
+                      - paragraph [ref=f5e284]: Any available therapist
+                      - generic [ref=f5e285]: "5.0"
+                      - button "Select" [ref=f5e289]
+                  - article [ref=f5e290]:
+                    - img "Sony" [ref=f5e293]
+                    - generic [ref=f5e294]:
+                      - heading "Sony" [level=3] [ref=f5e295]
+                      - paragraph [ref=f5e296]: Massage Expert
+                      - generic [ref=f5e297]: "4.9"
+                      - button "Select" [ref=f5e301]
+                  - article [ref=f5e302]:
+                    - img "Jesai" [ref=f5e305]
+                    - generic [ref=f5e306]:
+                      - heading "Jesai" [level=3] [ref=f5e307]
+                      - paragraph [ref=f5e308]: Spa Therapist
+                      - generic [ref=f5e309]: "4.8"
+                      - button "Select" [ref=f5e313]
+                  - article [ref=f5e314]:
+                    - img "Sami" [ref=f5e317]
+                    - generic [ref=f5e318]:
+                      - heading "Sami" [level=3] [ref=f5e319]
+                      - paragraph [ref=f5e320]: Wellness Coach
+                      - generic [ref=f5e321]: "4.7"
+                      - button "Select" [ref=f5e325]
+                  - article [ref=f5e326]:
+                    - img "Samar" [ref=f5e329]
+                    - generic [ref=f5e330]:
+                      - heading "Samar" [level=3] [ref=f5e331]
+                      - paragraph [ref=f5e332]: Thai Specialist
+                      - generic [ref=f5e333]: "4.6"
+                      - button "Select" [ref=f5e337]
+          - complementary [ref=f5e338]:
+            - generic [ref=f5e340]:
+              - generic [ref=f5e341]:
+                - tablist "Catalog type" [ref=f5e342]:
+                  - tab "Service" [selected] [ref=f5e343]
+                  - tab "Product" [ref=f5e344]
+                - button "Select" [ref=f5e345]
+              - generic [ref=f5e349]:
+                - complementary [ref=f5e350]:
+                  - navigation [ref=f5e351]:
+                    - button "Massage Therapy" [ref=f5e352]
+                    - button "Nail Care" [ref=f5e355]
+                    - button "Facials & Skincare" [ref=f5e358]
+                    - button "Hair Services" [ref=f5e361]
+                    - button "Makeup & Brows" [ref=f5e364]
+                    - button "Waxing & Body Care" [ref=f5e367]
+                    - button "Pamper Packages" [ref=f5e370]
+                    - button "Wellness" [ref=f5e373]
+                    - button "Add-ons" [ref=f5e376]
+                - generic [ref=f5e381]:
+                  - generic [ref=f5e382]:
+                    - generic [ref=f5e383]:
+                      - heading "Select Services" [level=3] [ref=f5e384]
+                      - paragraph [ref=f5e385]: Massage Therapy · 9 available
+                    - group "Select gender" [ref=f5e386]:
+                      - button "Male" [pressed] [ref=f5e387]
+                      - button "Female" [ref=f5e392]
+                  - generic [ref=f5e395]:
+                    - article [ref=f5e396]:
+                      - button "View images for Swedish Massage" [ref=f5e397]:
+                        - img "Swedish Massage" [ref=f5e398]
+                      - generic [ref=f5e399]:
+                        - heading [level=3] [ref=f5e400]:
+                          - button "Swedish Massage" [ref=f5e401]
+                        - generic [ref=f5e402]:
+                          - generic [ref=f5e403]:
+                            - paragraph [ref=f5e404]: $99
+                            - generic [ref=f5e405]: 60 min
+                          - button "Select Swedish Massage" [ref=f5e410]
+                    - article [ref=f5e412]:
+                      - button "View images for Deep Tissue Massage" [ref=f5e413]:
+                        - img "Deep Tissue Massage" [ref=f5e414]
+                      - generic [ref=f5e415]:
+                        - heading [level=3] [ref=f5e416]:
+                          - button "Deep Tissue Massage" [ref=f5e417]
+                        - generic [ref=f5e418]:
+                          - generic [ref=f5e419]:
+                            - paragraph [ref=f5e420]: $119
+                            - generic [ref=f5e421]: 75 min
+                          - button "Select Deep Tissue Massage" [ref=f5e426]
+                    - article [ref=f5e428]:
+                      - button "View images for Hot Stone Massage" [ref=f5e429]:
+                        - img "Hot Stone Massage" [ref=f5e430]
+                      - generic [ref=f5e431]:
+                        - heading [level=3] [ref=f5e432]:
+                          - button "Hot Stone Massage" [ref=f5e433]
+                        - generic [ref=f5e434]:
+                          - generic [ref=f5e435]:
+                            - paragraph [ref=f5e436]: $129
+                            - generic [ref=f5e437]: 90 min
+                          - button "Select Hot Stone Massage" [ref=f5e442]
+                    - article [ref=f5e444]:
+                      - button "View images for Prenatal Massage" [ref=f5e445]:
+                        - img "Prenatal Massage" [ref=f5e446]
+                      - generic [ref=f5e447]:
+                        - heading [level=3] [ref=f5e448]:
+                          - button "Prenatal Massage" [ref=f5e449]
+                        - generic [ref=f5e450]:
+                          - generic [ref=f5e451]:
+                            - paragraph [ref=f5e452]: $109
+                            - generic [ref=f5e453]: 60 min
+                          - button "Select Prenatal Massage" [ref=f5e458]
+                    - article [ref=f5e460]:
+                      - button "View images for Aromatherapy Massage" [ref=f5e461]:
+                        - img "Aromatherapy Massage" [ref=f5e462]
+                      - generic [ref=f5e463]:
+                        - heading [level=3] [ref=f5e464]:
+                          - button "Aromatherapy Massage" [ref=f5e465]
+                        - generic [ref=f5e466]:
+                          - generic [ref=f5e467]:
+                            - paragraph [ref=f5e468]: $99
+                            - generic [ref=f5e469]: 60 min
+                          - button "Select Aromatherapy Massage" [ref=f5e474]
+                    - article [ref=f5e476]:
+                      - button "View images for Couples Massage" [ref=f5e477]:
+                        - img "Couples Massage" [ref=f5e478]
+                      - generic [ref=f5e479]:
+                        - heading [level=3] [ref=f5e480]:
+                          - button "Couples Massage" [ref=f5e481]
+                        - generic [ref=f5e482]:
+                          - generic [ref=f5e483]:
+                            - paragraph [ref=f5e484]: $189
+                            - generic [ref=f5e485]: 90 min
+                          - button "Select Couples Massage" [ref=f5e490]
+                    - article [ref=f5e492]:
+                      - button "View images for Lymphatic Drainage" [ref=f5e493]:
+                        - img "Lymphatic Drainage" [ref=f5e494]
+                      - generic [ref=f5e495]:
+                        - heading [level=3] [ref=f5e496]:
+                          - button "Lymphatic Drainage" [ref=f5e497]
+                        - generic [ref=f5e498]:
+                          - generic [ref=f5e499]:
+                            - paragraph [ref=f5e500]: $99
+                            - generic [ref=f5e501]: 60 min
+                          - button "Select Lymphatic Drainage" [ref=f5e506]
+                    - article [ref=f5e508]:
+                      - button "View images for Reflexology" [ref=f5e509]:
+                        - img "Reflexology" [ref=f5e510]
+                      - generic [ref=f5e511]:
+                        - heading [level=3] [ref=f5e512]:
+                          - button "Reflexology" [ref=f5e513]
+                        - generic [ref=f5e514]:
+                          - generic [ref=f5e515]:
+                            - paragraph [ref=f5e516]: $79
+                            - generic [ref=f5e517]: 45 min
+                          - button "Select Reflexology" [ref=f5e522]
+                    - article [ref=f5e524]:
+                      - button "View images for Indian Head Massage" [ref=f5e525]:
+                        - img "Indian Head Massage" [ref=f5e526]
+                      - generic [ref=f5e527]:
+                        - heading [level=3] [ref=f5e528]:
+                          - button "Indian Head Massage" [ref=f5e529]
+                        - generic [ref=f5e530]:
+                          - generic [ref=f5e531]:
+                            - paragraph [ref=f5e532]: $69
+                            - generic [ref=f5e533]: 30 min
+                          - button "Select Indian Head Massage" [ref=f5e538]
+      - button "NEXT" [ref=f5e549]

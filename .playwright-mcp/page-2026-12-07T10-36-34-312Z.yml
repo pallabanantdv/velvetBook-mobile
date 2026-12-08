@@ -1,0 +1,282 @@
+- generic [active] [ref=f3e1]:
+  - generic [ref=f3e35]:
+    - img "VelvetBook" [ref=f3e38]
+    - heading "VELVETBOOK" [level=1] [ref=f3e41]
+    - generic [ref=f3e42]:
+      - generic [ref=f3e43]: Beauty
+      - generic [ref=f3e44]: •
+      - generic [ref=f3e45]: Wellness
+      - generic [ref=f3e46]: •
+      - generic [ref=f3e47]: Yours
+  - banner [ref=f3e51]:
+    - generic [ref=f3e52]:
+      - generic [ref=f3e53]:
+        - img "Velvetbook" [ref=f3e54]
+        - generic [ref=f3e55]:
+          - heading "VELVETBOOK" [level=1] [ref=f3e56]
+          - generic [ref=f3e64]:
+            - generic [ref=f3e65]: Beauty
+            - generic [ref=f3e66]: •
+            - generic [ref=f3e67]: Wellness
+            - generic [ref=f3e68]: •
+            - generic [ref=f3e69]: Yours
+      - generic [ref=f3e71]:
+        - textbox "Search services, salons, spas..." [ref=f3e76]
+        - button "Enable location" [ref=f3e78]
+        - button "Open filters" [ref=f3e84]
+      - navigation "Primary navigation" [ref=f3e86]:
+        - link "Home" [ref=f3e87] [cursor=pointer]:
+          - /url: /home
+        - link "Deals" [ref=f3e88] [cursor=pointer]:
+          - /url: /deals
+        - link "Negotiation" [ref=f3e89] [cursor=pointer]:
+          - /url: /service-category/barber
+        - link "My Bookings" [ref=f3e90] [cursor=pointer]:
+          - /url: /mybooking
+      - generic [ref=f3e91]:
+        - button [ref=f3e93] [cursor=pointer]
+        - button "Notifications" [ref=f3e97] [cursor=pointer]:
+          - generic [ref=f3e101]: "2"
+        - button [ref=f3e103]:
+          - img "Profile" [ref=f3e105]
+  - main [ref=f3e108]:
+    - generic [ref=f3e110]:
+      - complementary [ref=f3e111]:
+        - generic [ref=f3e112]:
+          - heading "Suggestions" [level=2] [ref=f3e113]
+          - button "Filter suggestions" [ref=f3e114]
+        - generic [ref=f3e118]:
+          - article [ref=f3e119]:
+            - button "Groom & Glow Barbers Groom & Glow Barbers Haircut 8 AM - 9 PM 4.8 (324+) 2.1 km away" [ref=f3e120]:
+              - img "Groom & Glow Barbers" [ref=f3e122]
+              - generic [ref=f3e123]:
+                - generic [ref=f3e124]:
+                  - generic [ref=f3e125]:
+                    - heading "Groom & Glow Barbers" [level=3] [ref=f3e126]
+                    - paragraph [ref=f3e127]: Haircut
+                  - generic [ref=f3e128]: 8 AM - 9 PM
+                - generic [ref=f3e129]:
+                  - generic [ref=f3e130]:
+                    - generic [ref=f3e133]: "4.8"
+                    - generic [ref=f3e134]: (324+)
+                  - generic [ref=f3e135]: 2.1 km away
+            - link "Book Now" [ref=f3e139] [cursor=pointer]:
+              - /url: /booking?organizationId=groom-glow-barbers
+          - article [ref=f3e144]:
+            - button "The Fade Studio The Fade Studio Haircut 8 AM - 8 PM 4.7 (215+) 3.4 km away" [ref=f3e145]:
+              - img "The Fade Studio" [ref=f3e147]
+              - generic [ref=f3e148]:
+                - generic [ref=f3e149]:
+                  - generic [ref=f3e150]:
+                    - heading "The Fade Studio" [level=3] [ref=f3e151]
+                    - paragraph [ref=f3e152]: Haircut
+                  - generic [ref=f3e153]: 8 AM - 8 PM
+                - generic [ref=f3e154]:
+                  - generic [ref=f3e155]:
+                    - generic [ref=f3e158]: "4.7"
+                    - generic [ref=f3e159]: (215+)
+                  - generic [ref=f3e160]: 3.4 km away
+            - link "Book Now" [ref=f3e164] [cursor=pointer]:
+              - /url: /booking?organizationId=fade-studio
+          - article [ref=f3e169]:
+            - button "Kingsman Barbershop Kingsman Barbershop Haircut 8 AM - 9 PM 4.6 (189+) 1.8 km away" [ref=f3e170]:
+              - img "Kingsman Barbershop" [ref=f3e172]
+              - generic [ref=f3e173]:
+                - generic [ref=f3e174]:
+                  - generic [ref=f3e175]:
+                    - heading "Kingsman Barbershop" [level=3] [ref=f3e176]
+                    - paragraph [ref=f3e177]: Haircut
+                  - generic [ref=f3e178]: 8 AM - 9 PM
+                - generic [ref=f3e179]:
+                  - generic [ref=f3e180]:
+                    - generic [ref=f3e183]: "4.6"
+                    - generic [ref=f3e184]: (189+)
+                  - generic [ref=f3e185]: 1.8 km away
+            - link "Book Now" [ref=f3e189] [cursor=pointer]:
+              - /url: /booking?organizationId=kingsman-barbershop
+          - article [ref=f3e194]:
+            - button "Urban Edge Barbers Urban Edge Barbers Haircut 8 AM - 8 PM 4.5 (143+) 4.2 km away" [ref=f3e195]:
+              - img "Urban Edge Barbers" [ref=f3e197]
+              - generic [ref=f3e198]:
+                - generic [ref=f3e199]:
+                  - generic [ref=f3e200]:
+                    - heading "Urban Edge Barbers" [level=3] [ref=f3e201]
+                    - paragraph [ref=f3e202]: Haircut
+                  - generic [ref=f3e203]: 8 AM - 8 PM
+                - generic [ref=f3e204]:
+                  - generic [ref=f3e205]:
+                    - generic [ref=f3e208]: "4.5"
+                    - generic [ref=f3e209]: (143+)
+                  - generic [ref=f3e210]: 4.2 km away
+            - link "Book Now" [ref=f3e214] [cursor=pointer]:
+              - /url: /booking?organizationId=urban-edge-barbers
+        - button "View More >" [ref=f3e220]
+      - generic [ref=f3e221]:
+        - generic [ref=f3e223]:
+          - generic [ref=f3e224]:
+            - img "Groom & Glow Barbers" [ref=f3e225]
+            - button "Timings" [ref=f3e229]
+            - generic [ref=f3e233]:
+              - button "Send" [ref=f3e234]
+              - button "Share" [ref=f3e238]
+          - generic [ref=f3e245]:
+            - generic [ref=f3e246]:
+              - generic [ref=f3e247]: 4.8 (120+ reviews)
+              - heading "Groom & Glow Barbers" [level=1] [ref=f3e251]
+            - paragraph [ref=f3e252]: Specialized deep tissue and traditional oil therapies for body recovery and relaxation.
+            - generic [ref=f3e253]:
+              - generic [ref=f3e254]: Online
+              - generic [ref=f3e256]: Indore, India
+            - generic [ref=f3e260]:
+              - link "Book Now" [ref=f3e261] [cursor=pointer]:
+                - /url: "#"
+              - button "Watch Video" [ref=f3e264]
+        - generic [ref=f3e268]:
+          - generic [ref=f3e269]: Today
+          - generic [ref=f3e272]:
+            - generic [ref=f3e274]:
+              - generic [ref=f3e275]: Hi! I'm interested in a haircut and beard styling. What are your prices?
+              - generic [ref=f3e276]: 10:30 AM
+            - generic [ref=f3e283]:
+              - generic [ref=f3e284]: Hello Emma! Thanks for reaching out. Our haircut starts from $45 and beard styling from $25. Combo packages are also available. Let me know if you'd like to book an appointment?
+              - generic [ref=f3e285]: 10:31 AM
+            - generic [ref=f3e288]:
+              - generic [ref=f3e289]: That sounds good. Do you have any availability this weekend?
+              - generic [ref=f3e290]: 10:33 AM
+            - generic [ref=f3e297]:
+              - generic [ref=f3e298]: Yes! We have slots on Saturday and Sunday. Would you like me to share the available times?
+              - generic [ref=f3e299]: 10:34 AM
+          - generic [ref=f3e302]:
+            - textbox "Type your message..." [ref=f3e303]
+            - button "Send message" [ref=f3e304]
+            - button "Attach file" [ref=f3e308]
+            - button "Gallery" [ref=f3e311]
+            - button "Camera" [ref=f3e316]
+            - button "Voice message" [ref=f3e320]
+      - complementary [ref=f3e324]:
+        - generic [ref=f3e325]:
+          - generic [ref=f3e326]:
+            - tablist "Catalog type" [ref=f3e327]:
+              - tab "Service" [selected] [ref=f3e328]
+              - tab "Product" [ref=f3e329]
+            - button "Select" [ref=f3e330]
+          - generic [ref=f3e334]:
+            - complementary [ref=f3e335]:
+              - navigation [ref=f3e336]:
+                - button "Massage Therapy" [ref=f3e337]
+                - button "Nail Care" [ref=f3e340]
+                - button "Facials & Skincare" [ref=f3e343]
+                - button "Hair Services" [ref=f3e346]
+                - button "Makeup & Brows" [ref=f3e349]
+                - button "Waxing & Body Care" [ref=f3e352]
+                - button "Pamper Packages" [ref=f3e355]
+                - button "Wellness" [ref=f3e358]
+                - button "Add-ons" [ref=f3e361]
+            - generic [ref=f3e366]:
+              - generic [ref=f3e367]:
+                - heading "Select Services" [level=3] [ref=f3e368]
+                - paragraph [ref=f3e369]: Massage Therapy · 9 available
+              - generic [ref=f3e370]:
+                - article [ref=f3e371]:
+                  - button "View images for Swedish Massage" [ref=f3e372]:
+                    - img "Swedish Massage" [ref=f3e373]
+                  - generic [ref=f3e374]:
+                    - heading [level=3] [ref=f3e375]:
+                      - button "Swedish Massage" [ref=f3e376]
+                    - generic [ref=f3e377]:
+                      - generic [ref=f3e378]:
+                        - paragraph [ref=f3e379]: $99
+                        - generic [ref=f3e380]: 60 min
+                      - button "Select Swedish Massage" [ref=f3e385]
+                - article [ref=f3e387]:
+                  - button "View images for Deep Tissue Massage" [ref=f3e388]:
+                    - img "Deep Tissue Massage" [ref=f3e389]
+                  - generic [ref=f3e390]:
+                    - heading [level=3] [ref=f3e391]:
+                      - button "Deep Tissue Massage" [ref=f3e392]
+                    - generic [ref=f3e393]:
+                      - generic [ref=f3e394]:
+                        - paragraph [ref=f3e395]: $119
+                        - generic [ref=f3e396]: 75 min
+                      - button "Select Deep Tissue Massage" [ref=f3e401]
+                - article [ref=f3e403]:
+                  - button "View images for Hot Stone Massage" [ref=f3e404]:
+                    - img "Hot Stone Massage" [ref=f3e405]
+                  - generic [ref=f3e406]:
+                    - heading [level=3] [ref=f3e407]:
+                      - button "Hot Stone Massage" [ref=f3e408]
+                    - generic [ref=f3e409]:
+                      - generic [ref=f3e410]:
+                        - paragraph [ref=f3e411]: $129
+                        - generic [ref=f3e412]: 90 min
+                      - button "Select Hot Stone Massage" [ref=f3e417]
+                - article [ref=f3e419]:
+                  - button "View images for Prenatal Massage" [ref=f3e420]:
+                    - img "Prenatal Massage" [ref=f3e421]
+                  - generic [ref=f3e422]:
+                    - heading [level=3] [ref=f3e423]:
+                      - button "Prenatal Massage" [ref=f3e424]
+                    - generic [ref=f3e425]:
+                      - generic [ref=f3e426]:
+                        - paragraph [ref=f3e427]: $109
+                        - generic [ref=f3e428]: 60 min
+                      - button "Select Prenatal Massage" [ref=f3e433]
+                - article [ref=f3e435]:
+                  - button "View images for Aromatherapy Massage" [ref=f3e436]:
+                    - img "Aromatherapy Massage" [ref=f3e437]
+                  - generic [ref=f3e438]:
+                    - heading [level=3] [ref=f3e439]:
+                      - button "Aromatherapy Massage" [ref=f3e440]
+                    - generic [ref=f3e441]:
+                      - generic [ref=f3e442]:
+                        - paragraph [ref=f3e443]: $99
+                        - generic [ref=f3e444]: 60 min
+                      - button "Select Aromatherapy Massage" [ref=f3e449]
+                - article [ref=f3e451]:
+                  - button "View images for Couples Massage" [ref=f3e452]:
+                    - img "Couples Massage" [ref=f3e453]
+                  - generic [ref=f3e454]:
+                    - heading [level=3] [ref=f3e455]:
+                      - button "Couples Massage" [ref=f3e456]
+                    - generic [ref=f3e457]:
+                      - generic [ref=f3e458]:
+                        - paragraph [ref=f3e459]: $189
+                        - generic [ref=f3e460]: 90 min
+                      - button "Select Couples Massage" [ref=f3e465]
+                - article [ref=f3e467]:
+                  - button "View images for Lymphatic Drainage" [ref=f3e468]:
+                    - img "Lymphatic Drainage" [ref=f3e469]
+                  - generic [ref=f3e470]:
+                    - heading [level=3] [ref=f3e471]:
+                      - button "Lymphatic Drainage" [ref=f3e472]
+                    - generic [ref=f3e473]:
+                      - generic [ref=f3e474]:
+                        - paragraph [ref=f3e475]: $99
+                        - generic [ref=f3e476]: 60 min
+                      - button "Select Lymphatic Drainage" [ref=f3e481]
+                - article [ref=f3e483]:
+                  - button "View images for Reflexology" [ref=f3e484]:
+                    - img "Reflexology" [ref=f3e485]
+                  - generic [ref=f3e486]:
+                    - heading [level=3] [ref=f3e487]:
+                      - button "Reflexology" [ref=f3e488]
+                    - generic [ref=f3e489]:
+                      - generic [ref=f3e490]:
+                        - paragraph [ref=f3e491]: $79
+                        - generic [ref=f3e492]: 45 min
+                      - button "Select Reflexology" [ref=f3e497]
+                - article [ref=f3e499]:
+                  - button "View images for Indian Head Massage" [ref=f3e500]:
+                    - img "Indian Head Massage" [ref=f3e501]
+                  - generic [ref=f3e502]:
+                    - heading [level=3] [ref=f3e503]:
+                      - button "Indian Head Massage" [ref=f3e504]
+                    - generic [ref=f3e505]:
+                      - generic [ref=f3e506]:
+                        - paragraph [ref=f3e507]: $69
+                        - generic [ref=f3e508]: 30 min
+                      - button "Select Indian Head Massage" [ref=f3e513]
+        - generic [ref=f3e516]:
+          - generic [ref=f3e517]: No items yet
+          - button "Send" [disabled] [ref=f3e525]
+  - alert [ref=f3e529]
